@@ -1,8 +1,12 @@
 
-<!-- DAT CTER | GITHUB PROFILE -->
+<!-- DAT CTER | GITHUB PROFILE README -->
 
 <div align="center">
   <img src="./assets/banner.png" width="100%" alt="Dat Cter Banner"/>
+</div>
+
+<div align="center">
+  <img src="./assets/avatar.png" width="150" alt="Dat Cter Avatar"/>
 </div>
 
 <h1 align="center">Hi there, I'm Dat 👋</h1>
