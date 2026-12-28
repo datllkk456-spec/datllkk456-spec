@@ -2,165 +2,135 @@
 <!-- DAT CTER | GITHUB PROFILE -->
 
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Dat Cter Banner"/>
+  <img src="./assets/banner.png" width="100%" alt="Dat Cter — Software Engineering Student"/>
 </div>
 
-<h1 align="center">Hi there, I'm Dat 👋</h1>
+<br/>
 
-<h3 align="center">Software Engineering Student | Aspiring Software Engineer</h3>
+<div align="center">
+  <img src="./assets/avatar.png" width="150" height="150" alt="Dat Cter avatar"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=550&lines=Code+%7C+Learn+%7C+Build+%7C+Grow;Exploring+Backend+%26+Microservices;Learning+Python+%26+DevOps;Interested+in+AI+Agents"/>
-</p>
+  <h1>Dat Cter 👋</h1>
 
-<p align="center">
+  <p>
+    <strong>Software Engineering Student @ PTIT</strong><br/>
+    Backend development · Cloud · DevOps · AI agents
+  </p>
+
   <a href="mailto:datllkk456@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-A78BFA?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/%C4%91%E1%BA%A1t-cter-undefined-748a323a4/">
-    <img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-A78BFA?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/datllkk456-spec">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
   </a>
-</p>
+  <img src="https://komarev.com/ghpvc/?username=datllkk456-spec&style=flat-square&color=A78BFA&label=PROFILE+VIEWS"/>
+</div>
 
----
+<br/>
 
-## 💜 About Me
+```text
+dat@cter ~> whoami
+Student by day. Builder by night.
 
-I'm Dat, a Software Engineering student at PTIT, interested in building practical software and exploring new technologies.
+dat@cter ~> current_focus
+[ Python ] [ FastAPI ] [ Docker ] [ Linux ] [ Microservices ] [ AI Agents ]
 
-- 🎓 Software Engineering Student at PTIT.
-- 🌱 Currently learning Python, Backend Development and DevOps.
-- ⚡ Interested in Microservices, Cloud Computing and AI Agents.
-- 🔭 Building personal projects and improving my programming skills.
-- 🎯 Goal: Become a versatile Software Engineer.
+dat@cter ~> mission
+Learning deeply. Building practically. Shipping consistently.
+```
 
----
+## About Me
 
-## 🛠️ Tech Stack
+Tôi là sinh viên ngành Kỹ thuật phần mềm tại PTIT, thích biến ý tưởng thành hệ thống phần mềm có thể sử dụng trong thực tế. Hiện tại tôi tập trung xây nền tảng backend vững chắc, làm quen DevOps và tìm hiểu cách tạo ra các ứng dụng được hỗ trợ bởi AI agent.
 
-### Programming Languages
+- Building REST APIs and backend systems
+- Learning Docker, Linux and deployment workflows
+- Exploring microservices and cloud architecture
+- Turning coursework and ideas into personal projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css"/>
-</p>
-
-### Backend & Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,mysql"/>
-</p>
-
-### Tools & Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman"/>
-</p>
-
-### Currently Exploring
-
-<p>
-  <img src="https://img.shields.io/badge/Microservices-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Cloud_Computing-8B5CF6?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/AI_Agents-A78BFA?style=for-the-badge"/>
-</p>
-
----
-
-## 🚀 Featured Projects
+## Tech Stack
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">Research Group Management API</h3>
-      <p align="center">REST API for managing research groups.</p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=python,fastapi,mysql"/>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Shop Dat Tech</h3>
-      <p align="center">E-commerce website for technology products.</p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=html,css,js,mysql"/>
-      </p>
+    <td align="center" width="25%"><strong>Languages</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp"/>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3 align="center">Dat Money Manager</h3>
-      <p align="center">Personal finance management desktop application for Windows.</p>
-      <p align="center">
-        <img src="https://skillicons.dev/icons?i=python"/>
-      </p>
+    <td align="center"><strong>Backend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=fastapi,mysql"/>
     </td>
-    <td width="50%">
-      <h3 align="center">More Projects</h3>
-      <p align="center">Explore my other repositories and experiments.</p>
-      <p align="center">
+  </tr>
+  <tr>
+    <td align="center"><strong>Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Tools</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman"/>
+    </td>
+  </tr>
+</table>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Research Group Management API</h3>
+      <p>REST API for creating and managing research groups, memberships and shared resources.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>MySQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Shop Dat Tech</h3>
+      <p>Technology e-commerce website for browsing products and practicing full-stack fundamentals.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>MySQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Dat Money Manager</h3>
+      <p>Desktop application for organizing personal income, expenses and financial history on Windows.</p>
+      <p><code>Python</code> <code>Desktop</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Explore the Lab</h3>
+      <p>Experiments, coursework and new ideas from my journey to becoming a versatile software engineer.</p>
+      <p>
         <a href="https://github.com/datllkk456-spec?tab=repositories">
-          <img src="https://img.shields.io/badge/View_Repositories-8B5CF6?style=for-the-badge&logo=github"/>
+          <img src="https://img.shields.io/badge/View_all_repositories-A78BFA?style=flat-square&logo=github&logoColor=white"/>
         </a>
       </p>
     </td>
   </tr>
 </table>
 
----
-
-## 📊 GitHub Statistics
+## GitHub Pulse
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=datllkk456-spec&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=datllkk456-spec&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=C4B5FD"/>
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=datllkk456-spec&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=datllkk456-spec&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=datllkk456-spec&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F5F3FF&area=true&area_color=7C3AED&hide_border=true" width="100%"/>
 </p>
 
----
+## Contribution Nebula
 
-## 📈 Contribution Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-nebula-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-nebula-light.svg"/>
+  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-nebula-dark.svg" width="100%" alt="Animated contribution nebula"/>
+</picture>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=datllkk456-spec&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/datllkk456-spec">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="mailto:datllkk456@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/%C4%91%E1%BA%A1t-cter-undefined-748a323a4/">
-    <img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 🌌 Contribution Journey
+<br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation"/>
-</div>
-
----
-
-<div align="center">
-
-### 💜 Code. Learn. Build. Grow.
-
-*Dream Big, Code Bigger.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer"/>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=Code.+Learn.+Build.+Grow.;One+commit+at+a+time.;Dream+big%2C+then+debug+it."/>
 </div>
