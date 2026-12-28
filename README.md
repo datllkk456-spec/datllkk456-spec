@@ -105,9 +105,9 @@ My current interests are **backend development, DevOps, cloud computing and AI a
 ## 07 / Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg"/>
-  <img src="./assets/snake-dark.svg" width="100%" alt="Animated pixel snake following my contribution graph"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg?v=afb9162"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake.svg?v=afb9162"/>
+  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg?v=afb9162" width="100%" alt="Animated contribution snake traversing the GitHub contribution grid"/>
 </picture>
 
 ## 08 / Achievement Quest Board
