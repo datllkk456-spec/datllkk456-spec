@@ -147,6 +147,14 @@ I'm Dat, a Software Engineering student at PTIT, interested in building practica
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
+</div>
+
+---
+
 <div align="center">
 
 ### 💜 Code. Learn. Build. Grow.
