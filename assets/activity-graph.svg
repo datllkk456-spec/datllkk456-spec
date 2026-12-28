@@ -31,9 +31,9 @@
 <text x="780.5" y="239" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="11">Oct</text>
 <rect x="838.5" y="198.1" width="34" height="16.9" rx="4" fill="#58A6FF"><title>Nov: 18 contributions</title></rect>
 <text x="855.5" y="239" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="11">Nov</text>
-<rect x="913.5" y="103.2" width="34" height="111.8" rx="4" fill="#A855F7"><title>Dec: 119 contributions</title></rect>
+<rect x="913.5" y="102.2" width="34" height="112.8" rx="4" fill="#A855F7"><title>Dec: 120 contributions</title></rect>
 <text x="930.5" y="239" text-anchor="middle" fill="#8B949E" font-family="Consolas, monospace" font-size="11">Dec</text>
-<path d="M 105.5 213.0 L 180.5 213.0 L 255.5 213.0 L 330.5 185.9 L 405.5 131.4 L 480.5 118.2 L 555.5 182.1 L 630.5 168.0 L 705.5 135.1 L 780.5 90.0 L 855.5 198.1 L 930.5 103.2" fill="none" stroke="#E6EDF3" stroke-opacity="0.4" stroke-width="2"/>
+<path d="M 105.5 213.0 L 180.5 213.0 L 255.5 213.0 L 330.5 185.9 L 405.5 131.4 L 480.5 118.2 L 555.5 182.1 L 630.5 168.0 L 705.5 135.1 L 780.5 90.0 L 855.5 198.1 L 930.5 102.2" fill="none" stroke="#E6EDF3" stroke-opacity="0.4" stroke-width="2"/>
 <circle cx="105.5" cy="213.0" r="3" fill="#E6EDF3"/>
 <circle cx="180.5" cy="213.0" r="3" fill="#E6EDF3"/>
 <circle cx="255.5" cy="213.0" r="3" fill="#E6EDF3"/>
@@ -45,5 +45,5 @@
 <circle cx="705.5" cy="135.1" r="3" fill="#E6EDF3"/>
 <circle cx="780.5" cy="90.0" r="3" fill="#E6EDF3"/>
 <circle cx="855.5" cy="198.1" r="3" fill="#E6EDF3"/>
-<circle cx="930.5" cy="103.2" r="3" fill="#E6EDF3"/>
+<circle cx="930.5" cy="102.2" r="3" fill="#E6EDF3"/>
 </svg>

@@ -32,22 +32,18 @@ Hiện tại mình đang học Python, Backend, DevOps và khám phá thêm nh�
 
 ## 04 / Player Profile
 
-<div align="center">
-  <img src="./assets/pixel-character.gif" width="300" alt="Mascot pixel DAT CTER ngồi lập trình cùng mèo đồng hành"/>
-</div>
+<table>
+  <tr>
+    <td width="36%" align="center" valign="middle">
+      <img src="./assets/pixel-character.gif" width="270" alt="Mascot pixel DAT CTER ngồi lập trình cùng mèo đồng hành"/>
+    </td>
+    <td width="64%" valign="middle">
+      <img src="./assets/player-profile.svg" width="100%" alt="Bảng Player Profile DAT CTER với trạng thái học tập, nhiệm vụ và số liệu GitHub thật"/>
+    </td>
+  </tr>
+</table>
 
-```text
-PLAYER     DAT CTER
-CLASS      Sinh viên Công nghệ phần mềm
-STATUS     Learning & Building
-PROJECTS   Xem các repository đã xác minh bên dưới
-QUEST      Học thêm công nghệ và hoàn thành dự án cá nhân
-LEVEL      01  [chỉ trang trí]
-EXP        [####......] 40%  [chỉ trang trí]
-COMPANION  Mèo pixel
-```
-
-*Level và EXP là chi tiết giao diện theo phong cách RPG, không phải thước đo năng lực hay thành tích.*
+*Level và EXP chỉ là chi tiết giao diện RPG; không đại diện cho năng lực hay thành tích.*
 
 ## 05 / Nhiệm vụ đang thực hiện
 

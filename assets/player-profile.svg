@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390" role="img" aria-label="Player Profile DAT CTER">
+<title>Player Profile · DAT CTER</title>
+<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs>
+<rect x="1" y="1" width="618" height="388" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="618" height="4" rx="2" fill="url(#edge)"/>
+<path d="M25 24h16l4 4-4 4H25l-4-4z" fill="#A855F7"/>
+<text x="54" y="33" fill="#E6EDF3" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1">PLAYER PROFILE</text>
+<rect x="470" y="15" width="126" height="27" rx="7" fill="#161B22" stroke="#58A6FF"/>
+<text x="533" y="33" text-anchor="middle" fill="#58A6FF" font-family="Consolas, monospace" font-size="10" font-weight="700">LEVEL 01 · TRANG TRÍ</text>
+<path d="M24 53H596" stroke="#30363D"/>
+<path d="M29 82l7-12 8 7 7-7 7 12-14 8z" fill="#A855F7"/>
+<text x="68" y="91" fill="#E6EDF3" font-family="Consolas, monospace" font-size="25" font-weight="700">DAT CTER</text>
+<text x="32" y="119" fill="#8B949E" font-family="Consolas, monospace" font-size="11">SINH VIÊN CÔNG NGHỆ PHẦN MỀM · PTIT</text>
+<circle cx="39" cy="145" r="5" fill="#3FB950"/>
+<text x="53" y="149" fill="#3FB950" font-family="Consolas, monospace" font-size="11" font-weight="700">TRẠNG THÁI · HỌC TẬP &amp; PHÁT TRIỂN</text>
+<text x="32" y="174" fill="#8B949E" font-family="Consolas, monospace" font-size="10">NHIỆM VỤ · HỌC HỎI, THỰC HÀNH VÀ HOÀN THÀNH DỰ ÁN</text>
+<text x="32" y="190" fill="#8B949E" font-family="Consolas, monospace" font-size="10">PROJECT LOG · REPOSITORY NỔI BẬT Ở BÊN DƯỚI</text>
+<rect x="24" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="38" y="239" fill="#58A6FF" font-family="Consolas, monospace" font-size="23" font-weight="700">664</text>
+<text x="38" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">CONTRIBUTION · 1 NĂM</text>
+<rect x="220" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="234" y="239" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">417</text>
+<text x="234" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">REPOSITORY CÔNG KHAI</text>
+<rect x="416" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
+<text x="430" y="239" fill="#3FB950" font-family="Consolas, monospace" font-size="23" font-weight="700">5</text>
+<text x="430" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">STARS · REPOSITORY GỐC</text>
+<text x="32" y="320" fill="#E6EDF3" font-family="Consolas, monospace" font-size="10" font-weight="700">EXP · CHỈ MANG TÍNH TRANG TRÍ</text>
+<rect x="32" y="335" width="500" height="8" rx="4" fill="#161B22"/>
+<rect x="32" y="335" width="200" height="8" rx="4" fill="#A855F7"/>
+<text x="575" y="344" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="10">40%</text>
+<text x="32" y="370" fill="#8B949E" font-family="Consolas, monospace" font-size="9">SỐ LIỆU GITHUB ĐƯỢC CẬP NHẬT HẰNG NGÀY · EXP KHÔNG PHẢI THÀNH TÍCH</text>
+</svg>
