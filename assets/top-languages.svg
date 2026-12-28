@@ -9,7 +9,7 @@
 <text x="49" y="101" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">Python</text>
 <rect x="250" y="89" width="355" height="8" rx="4" fill="#161B22"/>
 <rect x="250" y="89" width="355" height="8" rx="4" fill="#3572A5"/>
-<text x="650" y="101" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="12">204 repos</text>
+<text x="650" y="101" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="12">205 repos</text>
 <circle cx="34" cy="126" r="5" fill="#F1E05A"/>
 <text x="49" y="130" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">JavaScript</text>
 <rect x="250" y="118" width="355" height="8" rx="4" fill="#161B22"/>
