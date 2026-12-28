@@ -43,8 +43,6 @@ Hiện tại mình đang học Python, Backend, DevOps và khám phá thêm nh�
   </tr>
 </table>
 
-*Level và EXP chỉ là chi tiết giao diện RPG; không đại diện cho năng lực hay thành tích.*
-
 ## 05 / Nhiệm vụ đang thực hiện
 
 - Học thêm công nghệ mới và hiểu cách áp dụng phù hợp.

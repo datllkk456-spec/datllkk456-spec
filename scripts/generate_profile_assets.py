@@ -173,14 +173,14 @@ def write_player_profile(
         [
             f'<text x="32" y="320" fill="{COLORS["text"]}" '
             'font-family="Consolas, monospace" font-size="10" font-weight="700">'
-            "EXP · CHỈ MANG TÍNH TRANG TRÍ</text>",
+            "EXP · TRANG TRÍ</text>",
             f'<rect x="32" y="335" width="500" height="8" rx="4" fill="{COLORS["panel"]}"/>',
             f'<rect x="32" y="335" width="200" height="8" rx="4" fill="{COLORS["purple"]}"/>',
             f'<text x="575" y="344" text-anchor="end" fill="{COLORS["purple"]}" '
             'font-family="Consolas, monospace" font-size="10">40%</text>',
             f'<text x="32" y="370" fill="{COLORS["muted"]}" '
             'font-family="Consolas, monospace" font-size="9">'
-            "SỐ LIỆU GITHUB ĐƯỢC CẬP NHẬT HẰNG NGÀY · EXP KHÔNG PHẢI THÀNH TÍCH</text>",
+            "SỐ LIỆU GITHUB · CẬP NHẬT HẰNG NGÀY</text>",
             "</svg>",
         ]
     )

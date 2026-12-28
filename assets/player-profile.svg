@@ -24,9 +24,9 @@
 <rect x="416" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
 <text x="430" y="239" fill="#3FB950" font-family="Consolas, monospace" font-size="23" font-weight="700">5</text>
 <text x="430" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">STARS · REPOSITORY GỐC</text>
-<text x="32" y="320" fill="#E6EDF3" font-family="Consolas, monospace" font-size="10" font-weight="700">EXP · CHỈ MANG TÍNH TRANG TRÍ</text>
+<text x="32" y="320" fill="#E6EDF3" font-family="Consolas, monospace" font-size="10" font-weight="700">EXP · TRANG TRÍ</text>
 <rect x="32" y="335" width="500" height="8" rx="4" fill="#161B22"/>
 <rect x="32" y="335" width="200" height="8" rx="4" fill="#A855F7"/>
 <text x="575" y="344" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="10">40%</text>
-<text x="32" y="370" fill="#8B949E" font-family="Consolas, monospace" font-size="9">SỐ LIỆU GITHUB ĐƯỢC CẬP NHẬT HẰNG NGÀY · EXP KHÔNG PHẢI THÀNH TÍCH</text>
+<text x="32" y="370" fill="#8B949E" font-family="Consolas, monospace" font-size="9">SỐ LIỆU GITHUB · CẬP NHẬT HẰNG NGÀY</text>
 </svg>
