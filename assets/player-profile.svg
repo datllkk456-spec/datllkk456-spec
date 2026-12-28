@@ -1,32 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" viewBox="0 0 620 390" role="img" aria-label="Player Profile DAT CTER">
 <title>Player Profile · DAT CTER</title>
-<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#A855F7"/></linearGradient></defs>
-<rect x="1" y="1" width="618" height="388" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-<rect x="1" y="1" width="618" height="4" rx="2" fill="url(#edge)"/>
-<path d="M25 24h16l4 4-4 4H25l-4-4z" fill="#A855F7"/>
+<path d="M14 2H606V6H612V10H616V14H618V376H614V382H610V386H606V388H14V384H8V380H4V376H2V14H6V8H10V4H14Z" fill="#30363D"/>
+<path d="M16 6H604V10H610V14H614V376H610V380H604V384H16V380H10V376H6V14H10V10H16Z" fill="#0D1117"/>
+<rect x="18" y="5" width="12" height="4" fill="#58A6FF"/>
+<rect x="34" y="5" width="12" height="4" fill="#58A6FF"/>
+<rect x="50" y="5" width="12" height="4" fill="#58A6FF"/>
+<rect x="66" y="5" width="12" height="4" fill="#A855F7"/>
+<rect x="82" y="5" width="12" height="4" fill="#A855F7"/>
+<rect x="98" y="5" width="12" height="4" fill="#A855F7"/>
+<rect x="25" y="22" width="6" height="6" fill="#A855F7"/>
+<rect x="31" y="28" width="6" height="6" fill="#A855F7"/>
+<rect x="25" y="34" width="6" height="6" fill="#A855F7"/>
+<rect x="19" y="28" width="6" height="6" fill="#A855F7"/>
 <text x="54" y="33" fill="#E6EDF3" font-family="Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1">PLAYER PROFILE</text>
-<rect x="470" y="15" width="126" height="27" rx="7" fill="#161B22" stroke="#58A6FF"/>
+<rect x="470" y="15" width="126" height="27" fill="#161B22" stroke="#58A6FF" stroke-width="2"/>
 <text x="533" y="33" text-anchor="middle" fill="#58A6FF" font-family="Consolas, monospace" font-size="10" font-weight="700">LEVEL 01 · TRANG TRÍ</text>
 <path d="M24 53H596" stroke="#30363D"/>
-<path d="M29 82l7-12 8 7 7-7 7 12-14 8z" fill="#A855F7"/>
+<rect x="30" y="73" width="6" height="6" fill="#A855F7"/>
+<rect x="36" y="67" width="6" height="6" fill="#A855F7"/>
+<rect x="42" y="73" width="6" height="6" fill="#A855F7"/>
+<rect x="36" y="79" width="6" height="6" fill="#A855F7"/>
+<rect x="36" y="73" width="6" height="6" fill="#58A6FF"/>
 <text x="68" y="91" fill="#E6EDF3" font-family="Consolas, monospace" font-size="25" font-weight="700">DAT CTER</text>
 <text x="32" y="119" fill="#8B949E" font-family="Consolas, monospace" font-size="11">SINH VIÊN CÔNG NGHỆ PHẦN MỀM · PTIT</text>
-<circle cx="39" cy="145" r="5" fill="#3FB950"/>
+<rect x="34" y="140" width="10" height="10" fill="#3FB950"/>
 <text x="53" y="149" fill="#3FB950" font-family="Consolas, monospace" font-size="11" font-weight="700">TRẠNG THÁI · HỌC TẬP &amp; PHÁT TRIỂN</text>
 <text x="32" y="174" fill="#8B949E" font-family="Consolas, monospace" font-size="10">NHIỆM VỤ · HỌC HỎI, THỰC HÀNH VÀ HOÀN THÀNH DỰ ÁN</text>
 <text x="32" y="190" fill="#8B949E" font-family="Consolas, monospace" font-size="10">PROJECT LOG · REPOSITORY NỔI BẬT Ở BÊN DƯỚI</text>
-<rect x="24" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="202" width="180" height="83" fill="#30363D"/>
+<rect x="26" y="204" width="176" height="79" fill="#161B22"/>
+<rect x="174" y="211" width="6" height="6" fill="#58A6FF"/>
+<rect x="186" y="211" width="6" height="6" fill="#58A6FF"/>
+<rect x="180" y="217" width="6" height="6" fill="#58A6FF"/>
 <text x="38" y="239" fill="#58A6FF" font-family="Consolas, monospace" font-size="23" font-weight="700">664</text>
 <text x="38" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">CONTRIBUTION · 1 NĂM</text>
-<rect x="220" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
+<rect x="220" y="202" width="180" height="83" fill="#30363D"/>
+<rect x="222" y="204" width="176" height="79" fill="#161B22"/>
+<rect x="370" y="211" width="6" height="6" fill="#A855F7"/>
+<rect x="382" y="211" width="6" height="6" fill="#A855F7"/>
+<rect x="376" y="217" width="6" height="6" fill="#A855F7"/>
 <text x="234" y="239" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">417</text>
 <text x="234" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">REPOSITORY CÔNG KHAI</text>
-<rect x="416" y="202" width="180" height="83" rx="9" fill="#161B22" stroke="#30363D"/>
+<rect x="416" y="202" width="180" height="83" fill="#30363D"/>
+<rect x="418" y="204" width="176" height="79" fill="#161B22"/>
+<rect x="566" y="211" width="6" height="6" fill="#3FB950"/>
+<rect x="578" y="211" width="6" height="6" fill="#3FB950"/>
+<rect x="572" y="217" width="6" height="6" fill="#3FB950"/>
 <text x="430" y="239" fill="#3FB950" font-family="Consolas, monospace" font-size="23" font-weight="700">5</text>
 <text x="430" y="264" fill="#8B949E" font-family="Consolas, monospace" font-size="9">STARS · REPOSITORY GỐC</text>
+<rect x="32" y="332" width="43" height="10" fill="#A855F7"/>
+<rect x="82" y="332" width="43" height="10" fill="#A855F7"/>
+<rect x="132" y="332" width="43" height="10" fill="#A855F7"/>
+<rect x="182" y="332" width="43" height="10" fill="#A855F7"/>
+<rect x="232" y="332" width="43" height="10" fill="#161B22"/>
+<rect x="282" y="332" width="43" height="10" fill="#161B22"/>
+<rect x="332" y="332" width="43" height="10" fill="#161B22"/>
+<rect x="382" y="332" width="43" height="10" fill="#161B22"/>
+<rect x="432" y="332" width="43" height="10" fill="#161B22"/>
+<rect x="482" y="332" width="43" height="10" fill="#161B22"/>
 <text x="32" y="320" fill="#E6EDF3" font-family="Consolas, monospace" font-size="10" font-weight="700">EXP · TRANG TRÍ</text>
-<rect x="32" y="335" width="500" height="8" rx="4" fill="#161B22"/>
-<rect x="32" y="335" width="200" height="8" rx="4" fill="#A855F7"/>
 <text x="575" y="344" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="10">40%</text>
 <text x="32" y="370" fill="#8B949E" font-family="Consolas, monospace" font-size="9">SỐ LIỆU GITHUB · CẬP NHẬT HẰNG NGÀY</text>
 </svg>

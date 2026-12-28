@@ -124,28 +124,36 @@ def write_player_profile(
         '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" '
         'viewBox="0 0 620 390" role="img" aria-label="Player Profile DAT CTER">',
         "<title>Player Profile · DAT CTER</title>",
-        "<defs><linearGradient id=\"edge\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">"
-        f'<stop offset="0" stop-color="{COLORS["blue"]}"/>'
-        f'<stop offset="1" stop-color="{COLORS["purple"]}"/>'
-        "</linearGradient></defs>",
-        f'<rect x="1" y="1" width="618" height="388" rx="16" fill="{COLORS["background"]}" '
-        f'stroke="{COLORS["border"]}" stroke-width="2"/>',
-        f'<rect x="1" y="1" width="618" height="4" rx="2" fill="url(#edge)"/>',
-        f'<path d="M25 24h16l4 4-4 4H25l-4-4z" fill="{COLORS["purple"]}"/>',
+        f'<path d="M14 2H606V6H612V10H616V14H618V376H614V382H610V386H606V388H14V384H8V380H4V376H2V14H6V8H10V4H14Z" fill="{COLORS["border"]}"/>',
+        f'<path d="M16 6H604V10H610V14H614V376H610V380H604V384H16V380H10V376H6V14H10V10H16Z" fill="{COLORS["background"]}"/>',
+        f'<rect x="18" y="5" width="12" height="4" fill="{COLORS["blue"]}"/>',
+        f'<rect x="34" y="5" width="12" height="4" fill="{COLORS["blue"]}"/>',
+        f'<rect x="50" y="5" width="12" height="4" fill="{COLORS["blue"]}"/>',
+        f'<rect x="66" y="5" width="12" height="4" fill="{COLORS["purple"]}"/>',
+        f'<rect x="82" y="5" width="12" height="4" fill="{COLORS["purple"]}"/>',
+        f'<rect x="98" y="5" width="12" height="4" fill="{COLORS["purple"]}"/>',
+        f'<rect x="25" y="22" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="31" y="28" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="25" y="34" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="19" y="28" width="6" height="6" fill="{COLORS["purple"]}"/>',
         f'<text x="54" y="33" fill="{COLORS["text"]}" font-family="Consolas, monospace" '
         'font-size="15" font-weight="700" letter-spacing="1">PLAYER PROFILE</text>',
-        f'<rect x="470" y="15" width="126" height="27" rx="7" fill="{COLORS["panel"]}" '
-        f'stroke="{COLORS["blue"]}"/>',
+        f'<rect x="470" y="15" width="126" height="27" fill="{COLORS["panel"]}" '
+        f'stroke="{COLORS["blue"]}" stroke-width="2"/>',
         f'<text x="533" y="33" text-anchor="middle" fill="{COLORS["blue"]}" '
         'font-family="Consolas, monospace" font-size="10" font-weight="700">'
         "LEVEL 01 · TRANG TRÍ</text>",
         f'<path d="M24 53H596" stroke="{COLORS["border"]}"/>',
-        f'<path d="M29 82l7-12 8 7 7-7 7 12-14 8z" fill="{COLORS["purple"]}"/>',
+        f'<rect x="30" y="73" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="36" y="67" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="42" y="73" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="36" y="79" width="6" height="6" fill="{COLORS["purple"]}"/>',
+        f'<rect x="36" y="73" width="6" height="6" fill="{COLORS["blue"]}"/>',
         f'<text x="68" y="91" fill="{COLORS["text"]}" font-family="Consolas, monospace" '
         'font-size="25" font-weight="700">DAT CTER</text>',
         f'<text x="32" y="119" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
         'font-size="11">SINH VIÊN CÔNG NGHỆ PHẦN MỀM · PTIT</text>',
-        f'<circle cx="39" cy="145" r="5" fill="{COLORS["green"]}"/>',
+        f'<rect x="34" y="140" width="10" height="10" fill="{COLORS["green"]}"/>',
         f'<text x="53" y="149" fill="{COLORS["green"]}" font-family="Consolas, monospace" '
         'font-size="11" font-weight="700">TRẠNG THÁI · HỌC TẬP &amp; PHÁT TRIỂN</text>',
         f'<text x="32" y="174" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
@@ -159,8 +167,13 @@ def write_player_profile(
         x = 24 + index * 196
         lines.extend(
             [
-                f'<rect x="{x}" y="202" width="{card_width}" height="83" rx="9" '
-                f'fill="{COLORS["panel"]}" stroke="{COLORS["border"]}"/>',
+                f'<rect x="{x}" y="202" width="{card_width}" height="83" '
+                f'fill="{COLORS["border"]}"/>',
+                f'<rect x="{x + 2}" y="204" width="{card_width - 4}" height="79" '
+                f'fill="{COLORS["panel"]}"/>',
+                f'<rect x="{x + 150}" y="211" width="6" height="6" fill="{color}"/>',
+                f'<rect x="{x + 162}" y="211" width="6" height="6" fill="{color}"/>',
+                f'<rect x="{x + 156}" y="217" width="6" height="6" fill="{color}"/>',
                 f'<text x="{x + 14}" y="239" fill="{color}" font-family="Consolas, monospace" '
                 f'font-size="23" font-weight="700">{int(value):,}</text>',
                 f'<text x="{x + 14}" y="264" fill="{COLORS["muted"]}" '
@@ -169,13 +182,17 @@ def write_player_profile(
             ]
         )
 
+    for segment in range(10):
+        fill = COLORS["purple"] if segment < 4 else COLORS["panel"]
+        lines.append(
+            f'<rect x="{32 + segment * 50}" y="332" width="43" height="10" fill="{fill}"/>'
+        )
+
     lines.extend(
         [
             f'<text x="32" y="320" fill="{COLORS["text"]}" '
             'font-family="Consolas, monospace" font-size="10" font-weight="700">'
             "EXP · TRANG TRÍ</text>",
-            f'<rect x="32" y="335" width="500" height="8" rx="4" fill="{COLORS["panel"]}"/>',
-            f'<rect x="32" y="335" width="200" height="8" rx="4" fill="{COLORS["purple"]}"/>',
             f'<text x="575" y="344" text-anchor="end" fill="{COLORS["purple"]}" '
             'font-family="Consolas, monospace" font-size="10">40%</text>',
             f'<text x="32" y="370" fill="{COLORS["muted"]}" '
