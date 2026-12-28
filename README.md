@@ -111,8 +111,8 @@ Tôi là sinh viên ngành Kỹ thuật phần mềm tại PTIT, thích biến �
 ## GitHub Pulse
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=datllkk456-spec&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=C4B5FD"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=datllkk456-spec&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
+  <img width="49%" src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub profile statistics"/>
+  <img width="49%" src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages in commits"/>
 </p>
 
 <p align="center">
