@@ -8,8 +8,6 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/avatar.png" width="150" height="150" alt="Dat Cter avatar"/>
-
   <h1>Dat Cter 👋</h1>
 
   <p>
