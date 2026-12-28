@@ -108,15 +108,34 @@ Tôi là sinh viên ngành Kỹ thuật phần mềm tại PTIT, thích biến �
   </tr>
 </table>
 
-## GitHub Pulse
+## Build Radar
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <p><strong>01 / ENGINEERING</strong></p>
+      <h3>Backend Systems</h3>
+      <p><code>Python</code> <code>FastAPI</code> <code>MySQL</code></p>
+      <p>Building useful APIs and learning how to structure reliable services.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong>02 / TOOLING</strong></p>
+      <h3>DevOps Foundations</h3>
+      <p><code>Docker</code> <code>Linux</code> <code>Git</code></p>
+      <p>Getting comfortable with the tools that take code from local to deployed.</p>
+    </td>
+    <td width="33%" valign="top">
+      <p><strong>03 / FRONTIER</strong></p>
+      <h3>AI Experiments</h3>
+      <p><code>AI Agents</code> <code>Cloud</code> <code>Microservices</code></p>
+      <p>Exploring ideas at the intersection of intelligent software and backend systems.</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub profile statistics"/>
-  <img width="49%" src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages in commits"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=datllkk456-spec&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=F5F3FF&area=true&area_color=7C3AED&hide_border=true" width="100%"/>
+  <strong>STATUS:</strong> Learning in public &nbsp;·&nbsp;
+  <strong>NEXT:</strong> Build, ship, improve
 </p>
 
 ## Contribution Nebula
