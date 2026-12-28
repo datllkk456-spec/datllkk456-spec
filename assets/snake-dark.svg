@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="64" viewBox="0 0 192 64" role="img" aria-label="Pixel snake mascot">
+  <title>Pixel snake mascot</title>
+  <g shape-rendering="crispEdges">
+    <rect x="16" y="32" width="16" height="16" fill="#203553"/>
+    <rect x="32" y="32" width="16" height="16" fill="#2D5A8E"/>
+    <rect x="48" y="32" width="16" height="16" fill="#58A6FF"/>
+    <rect x="48" y="16" width="16" height="16" fill="#58A6FF"/>
+    <rect x="64" y="16" width="16" height="16" fill="#2D5A8E"/>
+    <rect x="80" y="16" width="16" height="16" fill="#203553"/>
+    <rect x="80" y="32" width="16" height="16" fill="#A855F7"/>
+    <rect x="96" y="32" width="16" height="16" fill="#A855F7"/>
+    <rect x="112" y="32" width="16" height="16" fill="#58A6FF"/>
+    <rect x="112" y="16" width="16" height="16" fill="#58A6FF"/>
+    <rect x="128" y="16" width="16" height="16" fill="#2D5A8E"/>
+    <rect x="144" y="16" width="16" height="16" fill="#A855F7"/>
+    <rect x="160" y="16" width="16" height="16" fill="#A855F7"/>
+    <rect x="168" y="19" width="3" height="3" fill="#E6EDF3"/>
+    <rect x="168" y="26" width="3" height="3" fill="#E6EDF3"/>
+  </g>
+</svg>

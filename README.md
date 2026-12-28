@@ -1,153 +1,137 @@
-
-<!-- DAT CTER | GITHUB PROFILE -->
-
-<div align="center">
-  <img src="./assets/banner.png" width="100%" alt="Dat Cter — Software Engineering Student"/>
-</div>
-
-<br/>
+<!-- DAT CTER | CYBERPUNK PIXEL ENGINEER -->
 
 <div align="center">
-  <h1>Dat Cter 👋</h1>
+  <p><sub>01 / HERO</sub></p>
+  <img src="./assets/banner.png" width="100%" alt="Dat Cter in a neon pixel city"/>
 
   <p>
-    <strong>Software Engineering Student @ PTIT</strong><br/>
-    Backend development · Cloud · DevOps · AI agents
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineering+Student+%40+PTIT;Python+%7C+Backend+%7C+DevOps;Code+the+future.+Learn+one+level+at+a+time." alt="Software Engineering Student at PTIT; Python, backend and DevOps; Code the future"/>
   </p>
 
-  <a href="mailto:datllkk456@gmail.com">
-    <img src="https://img.shields.io/badge/Email-A78BFA?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/datllkk456-spec">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=datllkk456-spec&style=flat-square&color=A78BFA&label=PROFILE+VIEWS"/>
+  <p>
+    <a href="https://github.com/datllkk456-spec">GitHub</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:datllkk456@gmail.com">Email</a>
+  </p>
 </div>
 
-<br/>
+## 02 / About Me
 
-```text
-dat@cter ~> whoami
-Student by day. Builder by night.
+I'm Dat, a Software Engineering student at **PTIT**. I enjoy building practical software, strengthening my Python and backend foundations, and learning how software moves from an idea to a reliable project.
 
-dat@cter ~> current_focus
-[ Python ] [ FastAPI ] [ Docker ] [ Linux ] [ Microservices ] [ AI Agents ]
+My current interests are **backend development, DevOps, cloud computing and AI agents**. I learn by exploring, building, and improving one small piece at a time.
 
-dat@cter ~> mission
-Learning deeply. Building practically. Shipping consistently.
-```
-
-## About Me
-
-Tôi là sinh viên ngành Kỹ thuật phần mềm tại PTIT, thích biến ý tưởng thành hệ thống phần mềm có thể sử dụng trong thực tế. Hiện tại tôi tập trung xây nền tảng backend vững chắc, làm quen DevOps và tìm hiểu cách tạo ra các ứng dụng được hỗ trợ bởi AI agent.
-
-- Building REST APIs and backend systems
-- Learning Docker, Linux and deployment workflows
-- Exploring microservices and cloud architecture
-- Turning coursework and ideas into personal projects
-
-## Tech Stack
+## 03 / Player Profile
 
 <table>
   <tr>
-    <td align="center" width="25%"><strong>Languages</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp"/>
+    <td width="32%" align="center" valign="middle">
+      <img src="./assets/pixel-character.gif" width="180" alt="Animated pixel engineer mascot"/>
     </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Backend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=fastapi,mysql"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Frontend</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,js"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Tools</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman"/>
+    <td width="68%" valign="middle">
+      <p><strong>CLASS</strong> &nbsp; Backend Apprentice <sub>(decorative)</sub></p>
+      <p><strong>STATUS</strong> &nbsp; Learning Python, FastAPI, Docker and Linux</p>
+      <p><strong>QUEST LOG</strong> &nbsp; API design · DevOps foundations · AI agents</p>
+      <p><strong>ACTIVE QUEST</strong> &nbsp; [Add a project currently in progress]</p>
+      <p><strong>PROJECT LOG</strong> &nbsp; See the verified public repositories below</p>
+      <p><strong>LV. 01</strong> &nbsp; <code>XP [####......] 40%</code></p>
+      <sub>RPG class, level and XP are fictional UI decorations, not measured skills or achievements.</sub>
     </td>
   </tr>
 </table>
 
-## Featured Projects
+## 04 / Tech Arsenal
+
+<p><strong>Programming Languages</strong><br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,c,cpp" alt="Python, Java, JavaScript, C and C++"/></p>
+
+<p><strong>Frontend</strong><br/>
+<img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/></p>
+
+<p><strong>Backend</strong><br/>
+<img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI"/></p>
+
+<p><strong>Database</strong><br/>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/></p>
+
+<p><strong>DevOps &amp; Tools</strong><br/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman" alt="Docker, Git, GitHub, Linux, VS Code and Postman"/></p>
+
+<p><strong>AI Tools</strong><br/>
+<code>AI agents — exploring</code> &nbsp; <code>Cloud — learning</code></p>
+
+## 05 / Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Research Group Management API</h3>
-      <p>REST API for creating and managing research groups, memberships and shared resources.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>MySQL</code></p>
+      <h3><a href="https://github.com/datllkk456-spec/Project_FastAPI_Research">Research Group Management API</a></h3>
+      <p>FastAPI project with user and research-project routes, plus research member and task models.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Shop Dat Tech</h3>
-      <p>Technology e-commerce website for browsing products and practicing full-stack fundamentals.</p>
-      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>MySQL</code></p>
+      <h3><a href="https://github.com/datllkk456-spec/LapTrinhWeb-MiniShop">MiniShop</a></h3>
+      <p>HTML coursework site with product, cart, login, registration and contact pages.</p>
+      <p><code>HTML</code> <code>Web fundamentals</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Dat Money Manager</h3>
-      <p>Desktop application for organizing personal income, expenses and financial history on Windows.</p>
-      <p><code>Python</code> <code>Desktop</code></p>
+      <h3><a href="https://github.com/datllkk456-spec/Micromouse-Simulator">Micromouse Simulator</a></h3>
+      <p>A C++ micromouse simulator project.</p>
+      <p><code>C++</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Explore the Lab</h3>
-      <p>Experiments, coursework and new ideas from my journey to becoming a versatile software engineer.</p>
-      <p>
-        <a href="https://github.com/datllkk456-spec?tab=repositories">
-          <img src="https://img.shields.io/badge/View_all_repositories-A78BFA?style=flat-square&logo=github&logoColor=white"/>
-        </a>
-      </p>
+      <h3><a href="https://github.com/datllkk456-spec?tab=repositories">More from the lab</a></h3>
+      <p>Browse my public repositories for coursework, experiments and other projects.</p>
+      <p><code>Explore repositories ↗</code></p>
     </td>
   </tr>
 </table>
 
-## Build Radar
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <p><strong>01 / ENGINEERING</strong></p>
-      <h3>Backend Systems</h3>
-      <p><code>Python</code> <code>FastAPI</code> <code>MySQL</code></p>
-      <p>Building useful APIs and learning how to structure reliable services.</p>
-    </td>
-    <td width="33%" valign="top">
-      <p><strong>02 / TOOLING</strong></p>
-      <h3>DevOps Foundations</h3>
-      <p><code>Docker</code> <code>Linux</code> <code>Git</code></p>
-      <p>Getting comfortable with the tools that take code from local to deployed.</p>
-    </td>
-    <td width="33%" valign="top">
-      <p><strong>03 / FRONTIER</strong></p>
-      <h3>AI Experiments</h3>
-      <p><code>AI Agents</code> <code>Cloud</code> <code>Microservices</code></p>
-      <p>Exploring ideas at the intersection of intelligent software and backend systems.</p>
-    </td>
-  </tr>
-</table>
+## 06 / GitHub Analytics
 
 <p align="center">
-  <strong>STATUS:</strong> Learning in public &nbsp;·&nbsp;
-  <strong>NEXT:</strong> Build, ship, improve
+  <img width="49%" src="./assets/github-stats.svg" alt="GitHub public repository statistics"/>
+  <img width="49%" src="./assets/top-languages.svg" alt="Top languages by primary repository language"/>
 </p>
 
-## Contribution Nebula
+<p align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution graph for the last year"/>
+</p>
+
+<p align="center"><sub>Generated from public GitHub data by this repository's scheduled workflow. Language bars count each repository's primary language.</sub></p>
+
+## 07 / Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-nebula-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-nebula-light.svg"/>
-  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/output/github-contribution-grid-nebula-dark.svg" width="100%" alt="Animated contribution nebula"/>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg"/>
+  <img src="./assets/snake-dark.svg" width="100%" alt="Animated pixel snake following my contribution graph"/>
 </picture>
 
-<br/>
+## 08 / Achievement Quest Board
+
+<blockquote>
+  <strong>Quest board — these are goals, not unlocked achievements.</strong>
+</blockquote>
+
+- [ ] Make a first verified open-source contribution.
+- [ ] Publish a project with clear setup and usage documentation.
+- [ ] Keep building and shipping useful software.
+
+## 09 / Beyond Code
+
+- **Learning goals:** deepen backend fundamentals, practice deployment, and explore practical AI-agent use cases.
+- **Off-screen interest:** `[Add a real personal interest here]`
+- **Dev mantra:** *Small commits. Useful software. Keep going.*
+
+## 10 / Connect
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2600&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=Code.+Learn.+Build.+Grow.;One+commit+at+a+time.;Dream+big%2C+then+debug+it."/>
+  <a href="https://github.com/datllkk456-spec">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:datllkk456@gmail.com">datllkk456@gmail.com</a>
 </div>
+
+<!-- Add a LinkedIn link here only after confirming the profile URL. -->
