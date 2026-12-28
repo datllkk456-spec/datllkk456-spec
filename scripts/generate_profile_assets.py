@@ -84,6 +84,33 @@ def escape(value: object) -> str:
     return html.escape(str(value), quote=True)
 
 
+def write_profile_status(profile: dict) -> None:
+    lines = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" '
+        'role="img" aria-label="GitHub profile status">',
+        "<title>GitHub profile status</title>",
+        f'<rect x="1" y="1" width="878" height="94" rx="14" fill="{COLORS["background"]}" '
+        f'stroke="{COLORS["border"]}" stroke-width="2"/>',
+        f'<circle cx="34" cy="35" r="6" fill="{COLORS["green"]}"/>',
+        f'<text x="51" y="40" fill="{COLORS["green"]}" font-family="Consolas, monospace" '
+        'font-size="13" font-weight="700">ONLINE</text>',
+        f'<text x="30" y="70" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
+        'font-size="11">LEARNING &amp; BUILDING</text>',
+        f'<text x="330" y="40" fill="{COLORS["blue"]}" font-family="Consolas, monospace" '
+        'font-size="26" font-weight="700">'
+        f'{int(profile.get("followers", 0))}</text>',
+        f'<text x="330" y="68" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
+        'font-size="11">GITHUB FOLLOWERS</text>',
+        f'<text x="600" y="40" fill="{COLORS["purple"]}" font-family="Consolas, monospace" '
+        'font-size="26" font-weight="700">'
+        f'{int(profile.get("public_repos", 0))}</text>',
+        f'<text x="600" y="68" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
+        'font-size="11">PUBLIC REPOSITORIES</text>',
+        "</svg>",
+    ]
+    (ASSETS / "profile-status.svg").write_text("\n".join(lines), encoding="utf-8")
+
+
 def card_start(width: int, height: int, title: str) -> list[str]:
     return [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -102,18 +129,23 @@ def card_start(width: int, height: int, title: str) -> list[str]:
     ]
 
 
-def write_stats(profile: dict, repositories: list[dict]) -> None:
+def write_stats(profile: dict, repositories: list[dict], contribution_total: int) -> None:
+    languages = Counter(
+        repo["language"]
+        for repo in repositories
+        if isinstance(repo.get("language"), str) and repo["language"]
+    )
+    ranked = languages.most_common(5)
     metrics = [
-        ("ORIGINAL REPOS", len(repositories), COLORS["blue"]),
-        ("STARS EARNED", sum(repo.get("stargazers_count", 0) for repo in repositories), COLORS["purple"]),
-        ("FORKS", sum(repo.get("forks_count", 0) for repo in repositories), COLORS["green"]),
-        ("FOLLOWERS", profile.get("followers", 0), COLORS["blue"]),
+        ("CONTRIBUTIONS / 1 YEAR", contribution_total, COLORS["blue"]),
+        ("PUBLIC REPOSITORIES", profile.get("public_repos", 0), COLORS["purple"]),
+        ("STARS ON ORIGINAL REPOS", sum(repo.get("stargazers_count", 0) for repo in repositories), COLORS["green"]),
     ]
-    positions = [(30, 101), (365, 101), (30, 184), (365, 184)]
-    lines = card_start(700, 230, "GitHub stats")
+    positions = [(30, 111), (30, 173), (30, 235)]
+    lines = card_start(960, 294, "GitHub analytics")
     lines.append(
         f'<text x="28" y="64" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="12">PUBLIC DATA · ORIGINAL REPOSITORIES</text>'
+        'font-size="12">LIVE PROFILE DATA · PUBLIC REPOSITORIES ONLY</text>'
     )
 
     for (label, value, color), (x, y) in zip(metrics, positions):
@@ -126,6 +158,30 @@ def write_stats(profile: dict, repositories: list[dict]) -> None:
             f'font-family="Consolas, monospace" font-size="11" letter-spacing="1">'
             f"{label}</text>"
         )
+
+    lines.append(
+        f'<text x="430" y="99" fill="{COLORS["text"]}" font-family="Consolas, monospace" '
+        'font-size="13" font-weight="700">TOP LANGUAGES · REPOSITORY PRIMARY LANGUAGE</text>'
+    )
+    if ranked:
+        max_count = ranked[0][1]
+        for index, (language, count) in enumerate(ranked):
+            y = 132 + index * 29
+            bar_width = round(330 * count / max_count)
+            color = LANGUAGE_COLORS.get(language, COLORS["purple"])
+            lines.extend(
+                [
+                    f'<circle cx="440" cy="{y - 4}" r="5" fill="{color}"/>',
+                    f'<text x="454" y="{y}" fill="{COLORS["text"]}" '
+                    f'font-family="Consolas, monospace" font-size="12">{escape(language)}</text>',
+                    f'<rect x="570" y="{y - 11}" width="330" height="8" rx="4" '
+                    f'fill="{COLORS["panel"]}"/>',
+                    f'<rect x="570" y="{y - 11}" width="{bar_width}" height="8" rx="4" '
+                    f'fill="{color}"/>',
+                    f'<text x="918" y="{y}" text-anchor="end" fill="{COLORS["muted"]}" '
+                    f'font-family="Consolas, monospace" font-size="11">{count}</text>',
+                ]
+            )
 
     lines.append("</svg>")
     (ASSETS / "github-stats.svg").write_text("\n".join(lines), encoding="utf-8")
@@ -208,11 +264,14 @@ def parse_contributions(page: str) -> list[dict]:
         if not date_match or not level_match:
             continue
 
+        tooltip = tooltips.get(id_match.group(1), "") if id_match else ""
+        count_match = re.search(r"([\d,]+)\s+contributions?", tooltip, re.IGNORECASE)
         days.append(
             {
                 "date": date.fromisoformat(date_match.group(1)),
                 "level": int(level_match.group(1)),
-                "tooltip": tooltips.get(id_match.group(1), "") if id_match else "",
+                "tooltip": tooltip,
+                "count": int(count_match.group(1).replace(",", "")) if count_match else 0,
             }
         )
 
@@ -221,16 +280,35 @@ def parse_contributions(page: str) -> list[dict]:
     return days
 
 
-def write_contributions(username: str) -> None:
-    page = request(f"https://github.com/users/{urllib.parse.quote(username)}/contributions")
-    days = parse_contributions(page.decode("utf-8", "replace"))
+def get_contribution_total(page: str, days: list[dict]) -> int:
+    summary_matches = re.findall(
+        r"<h2\b[^>]*>(.*?)</h2>", page, flags=re.IGNORECASE | re.DOTALL
+    )
+    for summary in summary_matches:
+        text = html.unescape(re.sub(r"<[^>]+>", " ", summary))
+        match = re.search(
+            r"([\d,]+)\s+contributions?\s+in the last year", text, re.IGNORECASE
+        )
+        if match:
+            total = int(match.group(1).replace(",", ""))
+            daily_total = sum(day["count"] for day in days)
+            if total != daily_total:
+                raise RuntimeError(
+                    "GitHub's annual contribution total does not match its daily calendar "
+                    f"({total} != {daily_total}); refusing to publish inconsistent analytics."
+                )
+            return total
+    raise RuntimeError("Could not read GitHub's annual contribution total from the public profile.")
+
+
+def write_contributions(days: list[dict]) -> None:
     start = min(day["date"] for day in days)
     cell = 11
     gap = 4
     step = cell + gap
     x_start = 83
     y_start = 82
-    width = 980
+    width = 1020
     height = 210
     palette = [
         COLORS["panel"],
@@ -291,6 +369,142 @@ def write_contributions(username: str) -> None:
     (ASSETS / "contributions.svg").write_text("\n".join(lines), encoding="utf-8")
 
 
+def write_activity(days: list[dict]) -> None:
+    now = date.today()
+    month_keys = []
+    year, month = now.year, now.month
+    for _ in range(12):
+        month_keys.append((year, month))
+        month -= 1
+        if month == 0:
+            year -= 1
+            month = 12
+    month_keys.reverse()
+    totals = Counter(
+        (day["date"].year, day["date"].month) for day in days for _ in range(day["count"])
+    )
+    values = [totals[key] for key in month_keys]
+    labels = [date(key[0], key[1], 1).strftime("%b") for key in month_keys]
+
+    width, height = 1020, 280
+    left, top, chart_width, chart_height = 68, 90, 900, 125
+    max_value = max(values, default=0) or 1
+    step = chart_width / 12
+    lines = card_start(width, height, "Contribution activity")
+    lines.append(
+        f'<text x="28" y="64" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
+        'font-size="12">MONTHLY CONTRIBUTIONS · LAST 12 CALENDAR MONTHS</text>'
+    )
+
+    for tick in range(4):
+        y = top + chart_height - tick * chart_height / 3
+        lines.append(
+            f'<line x1="{left}" y1="{y:.1f}" x2="{left + chart_width}" y2="{y:.1f}" '
+            f'stroke="{COLORS["border"]}" stroke-width="1"/>'
+        )
+
+    points = []
+    bar_width = 34
+    for index, (label, value) in enumerate(zip(labels, values)):
+        x = left + index * step + (step - bar_width) / 2
+        bar_height = chart_height * value / max_value if value else 2
+        y = top + chart_height - bar_height
+        color = COLORS["blue"] if index % 2 == 0 else COLORS["purple"]
+        lines.append(
+            f'<rect x="{x:.1f}" y="{y:.1f}" width="{bar_width}" height="{bar_height:.1f}" '
+            f'rx="4" fill="{color}"><title>{label}: {value} contributions</title></rect>'
+        )
+        points.append((x + bar_width / 2, y))
+        lines.append(
+            f'<text x="{x + bar_width / 2:.1f}" y="239" text-anchor="middle" '
+            f'fill="{COLORS["muted"]}" font-family="Consolas, monospace" font-size="11">'
+            f"{label}</text>"
+        )
+
+    if len(points) > 1:
+        path = " ".join(
+            ("M" if index == 0 else "L") + f" {x:.1f} {y:.1f}"
+            for index, (x, y) in enumerate(points)
+        )
+        lines.append(
+            f'<path d="{path}" fill="none" stroke="{COLORS["text"]}" '
+            'stroke-opacity="0.4" stroke-width="2"/>'
+        )
+        for x, y in points:
+            lines.append(
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="{COLORS["text"]}"/>'
+            )
+
+    lines.append("</svg>")
+    (ASSETS / "activity-graph.svg").write_text("\n".join(lines), encoding="utf-8")
+
+
+def write_achievement_board(profile: dict, repositories: list[dict], contribution_total: int) -> None:
+    earned = [
+        ("01", "Repository đầu tiên", "Đã có repository công khai", profile.get("public_repos", 0) > 0),
+        ("02", "Người xây dựng dự án", "Có repository dự án đã xác minh", any(
+            repo.get("name") in {"Project_FastAPI_Research", "Micromouse-Simulator"}
+            for repo in repositories
+        )),
+        ("03", "Dấu chân Contribution", "Có hoạt động trên lịch GitHub", contribution_total > 0),
+    ]
+    goals = [
+        ("G1", "Đóng góp mã nguồn mở", "MỤC TIÊU"),
+        ("G2", "Duy trì nhịp học và xây dựng", "MỤC TIÊU"),
+    ]
+    lines = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" '
+        'role="img" aria-label="Bảng nhiệm vụ thành tựu GitHub">',
+        "<title>Bảng nhiệm vụ thành tựu GitHub</title>",
+        "<defs><linearGradient id=\"edge\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">"
+        f'<stop offset="0" stop-color="{COLORS["blue"]}"/>'
+        f'<stop offset="1" stop-color="{COLORS["purple"]}"/>'
+        "</linearGradient></defs>",
+        f'<rect x="1" y="1" width="898" height="270" rx="16" fill="{COLORS["background"]}" '
+        f'stroke="{COLORS["border"]}" stroke-width="2"/>',
+        f'<rect x="1" y="1" width="898" height="4" rx="2" fill="url(#edge)"/>',
+        f'<text x="28" y="39" fill="{COLORS["text"]}" font-family="Consolas, monospace" '
+        'font-size="16" font-weight="700">QUEST BOARD · EARNED VS GOALS</text>',
+    ]
+    for index, (code, title, detail, is_earned) in enumerate(earned):
+        y = 78 + index * 48
+        state = "UNLOCKED" if is_earned else "GOAL"
+        color = COLORS["green"] if is_earned else COLORS["muted"]
+        lines.extend(
+            [
+                f'<rect x="27" y="{y - 19}" width="846" height="38" rx="8" '
+                f'fill="{COLORS["panel"]}" stroke="{COLORS["border"]}"/>',
+                f'<text x="43" y="{y + 4}" fill="{COLORS["blue"]}" '
+                f'font-family="Consolas, monospace" font-size="12">{code}</text>',
+                f'<text x="83" y="{y + 4}" fill="{COLORS["text"]}" '
+                f'font-family="Consolas, monospace" font-size="13" font-weight="700">'
+                f"{escape(title)}</text>",
+                f'<text x="390" y="{y + 4}" fill="{COLORS["muted"]}" '
+                f'font-family="Consolas, monospace" font-size="11">{escape(detail)}</text>',
+                f'<text x="850" y="{y + 4}" text-anchor="end" fill="{color}" '
+                f'font-family="Consolas, monospace" font-size="10" font-weight="700">'
+                f"{state}</text>",
+            ]
+        )
+
+    for index, (code, title, state) in enumerate(goals):
+        y = 222 + index * 23
+        lines.extend(
+            [
+                f'<text x="43" y="{y}" fill="{COLORS["purple"]}" '
+                f'font-family="Consolas, monospace" font-size="11">{code}</text>',
+                f'<text x="83" y="{y}" fill="{COLORS["muted"]}" '
+                f'font-family="Consolas, monospace" font-size="11">{escape(title)}</text>',
+                f'<text x="850" y="{y}" text-anchor="end" fill="{COLORS["purple"]}" '
+                f'font-family="Consolas, monospace" font-size="10">{state}</text>',
+            ]
+        )
+    lines.append("</svg>")
+    achievements_dir = ASSETS / "achievements"
+    achievements_dir.mkdir(parents=True, exist_ok=True)
+    (achievements_dir / "quest-board.svg").write_text("\n".join(lines), encoding="utf-8")
+
+
 def main() -> None:
     if not USERNAME.strip():
         raise RuntimeError("GITHUB_USERNAME must be set to a GitHub account name.")
@@ -298,9 +512,17 @@ def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     profile = get_profile(USERNAME)
     repositories = get_owned_repositories(USERNAME)
-    write_stats(profile, repositories)
+    contribution_page = request(
+        f"https://github.com/users/{urllib.parse.quote(USERNAME)}/contributions"
+    ).decode("utf-8", "replace")
+    days = parse_contributions(contribution_page)
+    contribution_total = get_contribution_total(contribution_page, days)
+    write_profile_status(profile)
+    write_stats(profile, repositories, contribution_total)
     write_languages(repositories)
-    write_contributions(USERNAME)
+    write_contributions(days)
+    write_activity(days)
+    write_achievement_board(profile, repositories, contribution_total)
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     print(f"Generated profile analytics for {USERNAME} from public GitHub data ({updated}).")
 

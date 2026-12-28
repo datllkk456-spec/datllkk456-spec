@@ -1,137 +1,151 @@
 <!-- DAT CTER | CYBERPUNK PIXEL ENGINEER -->
 
 <div align="center">
-  <p><sub>01 / HERO</sub></p>
-  <img src="./assets/banner.png" width="100%" alt="Dat Cter in a neon pixel city"/>
-
-  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Software+Engineering+Student+%40+PTIT;Python+%7C+Backend+%7C+DevOps;Code+the+future.+Learn+one+level+at+a+time." alt="Software Engineering Student at PTIT; Python, backend and DevOps; Code the future"/>
-  </p>
-
-  <p>
-    <a href="https://github.com/datllkk456-spec">GitHub</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:datllkk456@gmail.com">Email</a>
-  </p>
+  <p><sub>01 / HERO BANNER</sub></p>
+  <img src="./assets/banner.png" width="100%" alt="DAT CTER trong thành phố cyberpunk cùng nhân vật pixel, laptop và mèo đồng hành"/>
 </div>
 
-## 02 / About Me
+<div align="center">
+  <picture>
+    <source srcset="./assets/terminal.gif" type="image/gif"/>
+    <img src="./assets/terminal.svg" width="100%" alt="Terminal DAT CTER: Học hỏi hôm nay. Kiến tạo ngày mai."/>
+  </picture>
+</div>
 
-I'm Dat, a Software Engineering student at **PTIT**. I enjoy building practical software, strengthening my Python and backend foundations, and learning how software moves from an idea to a reliable project.
+## 02 / Lượt xem &amp; kết nối nhanh
 
-My current interests are **backend development, DevOps, cloud computing and AI agents**. I learn by exploring, building, and improving one small piece at a time.
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=datllkk456-spec&amp;style=flat-square&amp;color=58A6FF&amp;label=PROFILE+VIEWS" alt="Lượt xem hồ sơ do Komarev theo dõi"/>
+  <br/>
+  <img src="./assets/profile-status.svg" width="100%" alt="Số người theo dõi GitHub và public repository được cập nhật tự động"/>
+  <br/>
+  <a href="https://github.com/datllkk456-spec">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:datllkk456@gmail.com">Email</a>
+</div>
 
-## 03 / Player Profile
+## 03 / Giới thiệu
 
-<table>
-  <tr>
-    <td width="32%" align="center" valign="middle">
-      <img src="./assets/pixel-character.gif" width="180" alt="Animated pixel engineer mascot"/>
-    </td>
-    <td width="68%" valign="middle">
-      <p><strong>CLASS</strong> &nbsp; Backend Apprentice <sub>(decorative)</sub></p>
-      <p><strong>STATUS</strong> &nbsp; Learning Python, FastAPI, Docker and Linux</p>
-      <p><strong>QUEST LOG</strong> &nbsp; API design · DevOps foundations · AI agents</p>
-      <p><strong>ACTIVE QUEST</strong> &nbsp; [Add a project currently in progress]</p>
-      <p><strong>PROJECT LOG</strong> &nbsp; See the verified public repositories below</p>
-      <p><strong>LV. 01</strong> &nbsp; <code>XP [####......] 40%</code></p>
-      <sub>RPG class, level and XP are fictional UI decorations, not measured skills or achievements.</sub>
-    </td>
-  </tr>
-</table>
+Xin chào, mình là **Đạt (DAT CTER)** — sinh viên ngành **Công nghệ phần mềm tại PTIT**. Mình thích tìm hiểu cách phần mềm được tạo nên, thử sức với nhiều mảng công nghệ và biến những gì đang học thành các dự án thực hành.
 
-## 04 / Tech Arsenal
+Hiện tại mình đang học Python, Backend, DevOps và khám phá thêm những hướng đi khác như AI. Đây là hành trình học hỏi; mình không tự nhận là chuyên gia ở các lĩnh vực này.
 
-<p><strong>Programming Languages</strong><br/>
-<img src="https://skillicons.dev/icons?i=python,java,js,c,cpp" alt="Python, Java, JavaScript, C and C++"/></p>
+## 04 / Player Profile
 
-<p><strong>Frontend</strong><br/>
-<img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS"/></p>
+<div align="center">
+  <img src="./assets/pixel-character.gif" width="300" alt="Mascot pixel DAT CTER ngồi lập trình cùng mèo đồng hành"/>
+</div>
 
-<p><strong>Backend</strong><br/>
-<img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI"/></p>
+```text
+PLAYER     DAT CTER
+CLASS      Sinh viên Công nghệ phần mềm
+STATUS     Learning & Building
+PROJECTS   Xem các repository đã xác minh bên dưới
+QUEST      Học thêm công nghệ và hoàn thành dự án cá nhân
+LEVEL      01  [chỉ trang trí]
+EXP        [####......] 40%  [chỉ trang trí]
+COMPANION  Mèo pixel
+```
 
-<p><strong>Database</strong><br/>
-<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/></p>
+*Level và EXP là chi tiết giao diện theo phong cách RPG, không phải thước đo năng lực hay thành tích.*
 
-<p><strong>DevOps &amp; Tools</strong><br/>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman" alt="Docker, Git, GitHub, Linux, VS Code and Postman"/></p>
+## 05 / Nhiệm vụ đang thực hiện
 
-<p><strong>AI Tools</strong><br/>
-<code>AI agents — exploring</code> &nbsp; <code>Cloud — learning</code></p>
+- Học thêm công nghệ mới và hiểu cách áp dụng phù hợp.
+- Hoàn thành các dự án cá nhân, ghi lại cách chúng hoạt động.
+- Cải thiện tư duy giải quyết vấn đề và kỹ năng lập trình.
+- Khám phá nhiều lĩnh vực công nghệ trước khi chọn hướng chuyên sâu.
 
-## 05 / Featured Projects
+## 06 / Tech Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/datllkk456-spec/Project_FastAPI_Research">Research Group Management API</a></h3>
-      <p>FastAPI project with user and research-project routes, plus research member and task models.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/datllkk456-spec/LapTrinhWeb-MiniShop">MiniShop</a></h3>
-      <p>HTML coursework site with product, cart, login, registration and contact pages.</p>
-      <p><code>HTML</code> <code>Web fundamentals</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/datllkk456-spec/Micromouse-Simulator">Micromouse Simulator</a></h3>
-      <p>A C++ micromouse simulator project.</p>
-      <p><code>C++</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/datllkk456-spec?tab=repositories">More from the lab</a></h3>
-      <p>Browse my public repositories for coursework, experiments and other projects.</p>
-      <p><code>Explore repositories ↗</code></p>
-    </td>
-  </tr>
-</table>
+**Programming Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,c,cpp" alt="Python, Java, JavaScript, C và C++"/>
 
-## 06 / GitHub Analytics
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css" alt="HTML và CSS"/>
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI"/>
+
+**Database**<br/>
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman" alt="Git, GitHub, VS Code, Docker, Linux và Postman"/>
+
+**Đang tìm hiểu**<br/>
+`AI Agents` &nbsp; `DevOps` &nbsp; `Cloud`
+
+## 07 / Dự án nổi bật
+
+### [Research Group Management API](https://github.com/datllkk456-spec/Project_FastAPI_Research)
+
+API thực hành quản lý người dùng và dự án nghiên cứu; repository có các router và model cho thành viên, nhiệm vụ.<br/>
+`Python` · `FastAPI` · `SQLAlchemy` · `MySQL`
+
+### [Micromouse Simulator](https://github.com/datllkk456-spec/Micromouse-Simulator)
+
+Khung ứng dụng C++17 cho robot tự hành trong mê cung 2D. Bản hiện tại thiết lập cấu trúc ứng dụng; mô phỏng trực quan và tìm đường vẫn là phần dự kiến phát triển.<br/>
+`C++17` · `CMake`
+
+### [MiniShop](https://github.com/datllkk456-spec/LapTrinhWeb-MiniShop)
+
+Bài thực hành website cửa hàng phụ kiện công nghệ với các trang sản phẩm, giỏ hàng, đăng nhập và liên hệ.<br/>
+`HTML`
+
+### [Library Management CLI](https://github.com/datllkk456-spec/BTL_PTITOnline_Python)
+
+Chương trình dòng lệnh quản lý sách và sinh viên, có các thao tác tìm kiếm, mượn và trả sách.<br/>
+`Python`
+
+## 08 / GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="./assets/github-stats.svg" alt="GitHub public repository statistics"/>
-  <img width="49%" src="./assets/top-languages.svg" alt="Top languages by primary repository language"/>
+  <img src="./assets/github-stats.svg" width="100%" alt="Thống kê GitHub và ngôn ngữ chính trong các repository gốc"/>
 </p>
 
 <p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution graph for the last year"/>
+  <img src="./assets/contributions.svg" width="100%" alt="Lịch Contribution GitHub trong một năm qua"/>
 </p>
 
-<p align="center"><sub>Generated from public GitHub data by this repository's scheduled workflow. Language bars count each repository's primary language.</sub></p>
+<p align="center">
+  <img src="./assets/activity-graph.svg" width="100%" alt="Biểu đồ Contribution GitHub theo tháng"/>
+</p>
 
-## 07 / Contribution Snake
+<p align="center"><sub>Số liệu được dựng từ GitHub API và lịch Contribution công khai. Ngôn ngữ được đếm theo ngôn ngữ chính của mỗi repository gốc, không tính fork. Workflow cập nhật hằng ngày.</sub></p>
+
+## 09 / Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg?v=afb9162"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake.svg?v=afb9162"/>
-  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg?v=afb9162" width="100%" alt="Animated contribution snake traversing the GitHub contribution grid"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake.svg"/>
+  <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg" width="100%" alt="Rắn pixel hoạt hình chạy trên lưới Contribution GitHub"/>
 </picture>
 
-## 08 / Achievement Quest Board
+## 10 / Thành tựu
 
-<blockquote>
-  <strong>Quest board — these are goals, not unlocked achievements.</strong>
-</blockquote>
+<p align="center">
+  <img src="./assets/achievements/quest-board.svg" width="100%" alt="Bảng thành tựu đã xác minh và mục tiêu tương lai"/>
+</p>
 
-- [ ] Make a first verified open-source contribution.
-- [ ] Publish a project with clear setup and usage documentation.
-- [ ] Keep building and shipping useful software.
+*Trạng thái đã mở khóa lấy từ repository và lịch Contribution công khai; các mục tiêu được đánh dấu riêng, không tính là thành tích.*
 
-## 09 / Beyond Code
+## 11 / Sở thích &amp; mục tiêu
 
-- **Learning goals:** deepen backend fundamentals, practice deployment, and explore practical AI-agent use cases.
-- **Off-screen interest:** `[Add a real personal interest here]`
-- **Dev mantra:** *Small commits. Useful software. Keep going.*
+- **Đang học:** Python, Backend, DevOps và các lĩnh vực công nghệ liên quan.
+- **Mục tiêu:** hoàn thành dự án có hướng dẫn sử dụng rõ ràng và tiếp tục mở rộng nền tảng kỹ thuật.
+- **Ngoài lập trình:** `[Bổ sung sở thích cá nhân tại đây]`
 
-## 10 / Connect
+> “Học hỏi hôm nay. Kiến tạo ngày mai.”
+
+## 12 / Liên hệ
 
 <div align="center">
   <a href="https://github.com/datllkk456-spec">GitHub</a>
   &nbsp;·&nbsp;
   <a href="mailto:datllkk456@gmail.com">datllkk456@gmail.com</a>
+  <br/><br/>
+  <img src="./assets/pixel-character.gif" width="140" alt="Mascot pixel DAT CTER và mèo đồng hành"/>
+  <br/>
+  <sub>DAT CTER // Học hỏi · Xây dựng · Tiến bộ</sub>
 </div>
-
-<!-- Add a LinkedIn link here only after confirming the profile URL. -->
