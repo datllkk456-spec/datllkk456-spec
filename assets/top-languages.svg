@@ -9,16 +9,16 @@
 <text x="49" y="101" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">Python</text>
 <rect x="250" y="89" width="355" height="8" rx="4" fill="#161B22"/>
 <rect x="250" y="89" width="355" height="8" rx="4" fill="#3572A5"/>
-<text x="650" y="101" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="12">206 repos</text>
+<text x="650" y="101" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="12">207 repos</text>
 <circle cx="34" cy="126" r="5" fill="#F1E05A"/>
 <text x="49" y="130" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">JavaScript</text>
 <rect x="250" y="118" width="355" height="8" rx="4" fill="#161B22"/>
-<rect x="250" y="118" width="64" height="8" rx="4" fill="#F1E05A"/>
+<rect x="250" y="118" width="63" height="8" rx="4" fill="#F1E05A"/>
 <text x="650" y="130" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="12">37 repos</text>
 <circle cx="34" cy="155" r="5" fill="#A8B9CC"/>
 <text x="49" y="159" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">C</text>
 <rect x="250" y="147" width="355" height="8" rx="4" fill="#161B22"/>
-<rect x="250" y="147" width="59" height="8" rx="4" fill="#A8B9CC"/>
+<rect x="250" y="147" width="58" height="8" rx="4" fill="#A8B9CC"/>
 <text x="650" y="159" text-anchor="end" fill="#8B949E" font-family="Consolas, monospace" font-size="12">34 repos</text>
 <circle cx="34" cy="184" r="5" fill="#E34C26"/>
 <text x="49" y="188" fill="#E6EDF3" font-family="Consolas, monospace" font-size="13">HTML</text>
