@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-label="Thuộc tính công nghệ của nhân vật DAT CTER">
+  <title>Character Attributes · DAT CTER</title>
+  <rect x="1" y="1" width="958" height="278" fill="#0D1117" stroke="#30363D" stroke-width="4"/>
+  <rect x="24" y="24" width="912" height="8" fill="#58A6FF"/>
+  <rect x="24" y="32" width="456" height="8" fill="#A855F7"/>
+  <text x="32" y="68" fill="#E6EDF3" font-family="Consolas, monospace" font-size="22" font-weight="700">CHARACTER ATTRIBUTES</text>
+  <g font-family="Consolas, monospace" font-size="16">
+    <g transform="translate(32 100)">
+      <rect width="286" height="58" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="16" y="16" width="26" height="26" fill="#3572A5"/>
+      <text x="58" y="36" fill="#E6EDF3" font-weight="700">PYTHON</text>
+      <text x="220" y="36" fill="#58A6FF">LANG</text>
+    </g>
+    <g transform="translate(337 100)">
+      <rect width="286" height="58" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="16" y="16" width="26" height="26" fill="#3178C6"/>
+      <text x="58" y="36" fill="#E6EDF3" font-weight="700">JAVA / C / C++</text>
+    </g>
+    <g transform="translate(642 100)">
+      <rect width="286" height="58" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="16" y="16" width="26" height="26" fill="#A855F7"/>
+      <text x="58" y="36" fill="#E6EDF3" font-weight="700">WEB</text>
+      <text x="220" y="36" fill="#A855F7">FRONT</text>
+    </g>
+    <g transform="translate(32 178)">
+      <rect width="286" height="58" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="16" y="16" width="26" height="26" fill="#009688"/>
+      <text x="58" y="36" fill="#E6EDF3" font-weight="700">FASTAPI</text>
+      <text x="220" y="36" fill="#3FB950">BACK</text>
+    </g>
+    <g transform="translate(337 178)">
+      <rect width="286" height="58" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="16" y="16" width="26" height="26" fill="#4479A1"/>
+      <text x="58" y="36" fill="#E6EDF3" font-weight="700">DATABASE</text>
+    </g>
+    <g transform="translate(642 178)">
+      <rect width="286" height="58" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="16" y="16" width="26" height="26" fill="#2496ED"/>
+      <text x="58" y="36" fill="#E6EDF3" font-weight="700">DEVOPS</text>
+      <text x="220" y="36" fill="#58A6FF">TOOLS</text>
+    </g>
+  </g>
+</svg>

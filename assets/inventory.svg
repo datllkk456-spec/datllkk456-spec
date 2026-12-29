@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Túi đồ công nghệ DAT CTER">
+  <title>Inventory · DAT CTER</title>
+  <rect x="1" y="1" width="958" height="298" fill="#0D1117" stroke="#30363D" stroke-width="4"/>
+  <text x="32" y="52" fill="#E6EDF3" font-family="Consolas, monospace" font-size="22" font-weight="700">INVENTORY</text>
+  <rect x="32" y="68" width="896" height="4" fill="#30363D"/>
+  <g font-family="Consolas, monospace" font-size="13">
+    <g transform="translate(32 92)">
+      <rect width="132" height="132" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="48" y="24" width="36" height="36" fill="#3572A5"/>
+      <rect x="54" y="30" width="24" height="24" fill="#58A6FF"/>
+      <text x="66" y="92" text-anchor="middle" fill="#E6EDF3">PYTHON</text>
+      <text x="66" y="112" text-anchor="middle" fill="#8B949E">LANGUAGE</text>
+    </g>
+    <g transform="translate(183 92)">
+      <rect width="132" height="132" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="48" y="24" width="36" height="36" fill="#F34B7D"/>
+      <rect x="54" y="30" width="24" height="24" fill="#161B22"/>
+      <text x="66" y="92" text-anchor="middle" fill="#E6EDF3">C / C++</text>
+      <text x="66" y="112" text-anchor="middle" fill="#8B949E">LANGUAGE</text>
+    </g>
+    <g transform="translate(334 92)">
+      <rect width="132" height="132" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="48" y="24" width="36" height="36" fill="#A855F7"/>
+      <rect x="54" y="30" width="24" height="24" fill="#0D1117"/>
+      <text x="66" y="92" text-anchor="middle" fill="#E6EDF3">FASTAPI</text>
+      <text x="66" y="112" text-anchor="middle" fill="#8B949E">BACKEND</text>
+    </g>
+    <g transform="translate(485 92)">
+      <rect width="132" height="132" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="48" y="24" width="36" height="36" fill="#4479A1"/>
+      <rect x="54" y="30" width="24" height="24" fill="#58A6FF"/>
+      <text x="66" y="92" text-anchor="middle" fill="#E6EDF3">MYSQL</text>
+      <text x="66" y="112" text-anchor="middle" fill="#8B949E">DATABASE</text>
+    </g>
+    <g transform="translate(636 92)">
+      <rect width="132" height="132" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="48" y="24" width="36" height="36" fill="#2496ED"/>
+      <rect x="54" y="30" width="24" height="24" fill="#161B22"/>
+      <text x="66" y="92" text-anchor="middle" fill="#E6EDF3">DOCKER</text>
+      <text x="66" y="112" text-anchor="middle" fill="#8B949E">DEVOPS</text>
+    </g>
+    <g transform="translate(787 92)">
+      <rect width="132" height="132" fill="#161B22" stroke="#30363D" stroke-width="3"/>
+      <rect x="48" y="24" width="36" height="36" fill="#F05133"/>
+      <rect x="54" y="30" width="24" height="24" fill="#E6EDF3"/>
+      <text x="66" y="92" text-anchor="middle" fill="#E6EDF3">GIT</text>
+      <text x="66" y="112" text-anchor="middle" fill="#8B949E">CONTROL</text>
+    </g>
+  </g>
+  <text x="32" y="268" fill="#8B949E" font-family="Consolas, monospace" font-size="12">DANH SÁCH TRANG BỊ · KHÔNG ĐẠI DIỆN CHO LEVEL KỸ NĂNG</text>
+</svg>

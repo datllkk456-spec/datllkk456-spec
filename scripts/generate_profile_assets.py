@@ -84,75 +84,6 @@ def escape(value: object) -> str:
     return html.escape(str(value), quote=True)
 
 
-PIXEL_GLYPHS = {
-    "A": ("01110", "10001", "10001", "11111", "10001", "10001", "10001"),
-    "B": ("11110", "10001", "10001", "11110", "10001", "10001", "11110"),
-    "C": ("01111", "10000", "10000", "10000", "10000", "10000", "01111"),
-    "D": ("11110", "10001", "10001", "10001", "10001", "10001", "11110"),
-    "E": ("11111", "10000", "10000", "11110", "10000", "10000", "11111"),
-    "F": ("11111", "10000", "10000", "11110", "10000", "10000", "10000"),
-    "G": ("01111", "10000", "10000", "10111", "10001", "10001", "01111"),
-    "H": ("10001", "10001", "10001", "11111", "10001", "10001", "10001"),
-    "I": ("11111", "00100", "00100", "00100", "00100", "00100", "11111"),
-    "J": ("00111", "00010", "00010", "00010", "10010", "10010", "01100"),
-    "K": ("10001", "10010", "10100", "11000", "10100", "10010", "10001"),
-    "L": ("10000", "10000", "10000", "10000", "10000", "10000", "11111"),
-    "M": ("10001", "11011", "10101", "10101", "10001", "10001", "10001"),
-    "N": ("10001", "11001", "10101", "10011", "10001", "10001", "10001"),
-    "O": ("01110", "10001", "10001", "10001", "10001", "10001", "01110"),
-    "P": ("11110", "10001", "10001", "11110", "10000", "10000", "10000"),
-    "Q": ("01110", "10001", "10001", "10001", "10101", "10010", "01101"),
-    "R": ("11110", "10001", "10001", "11110", "10100", "10010", "10001"),
-    "S": ("01111", "10000", "10000", "01110", "00001", "00001", "11110"),
-    "T": ("11111", "00100", "00100", "00100", "00100", "00100", "00100"),
-    "U": ("10001", "10001", "10001", "10001", "10001", "10001", "01110"),
-    "V": ("10001", "10001", "10001", "10001", "10001", "01010", "00100"),
-    "W": ("10001", "10001", "10001", "10101", "10101", "10101", "01010"),
-    "X": ("10001", "10001", "01010", "00100", "01010", "10001", "10001"),
-    "Y": ("10001", "10001", "01010", "00100", "00100", "00100", "00100"),
-    "Z": ("11111", "00001", "00010", "00100", "01000", "10000", "11111"),
-    "0": ("01110", "10001", "10011", "10101", "11001", "10001", "01110"),
-    "1": ("00100", "01100", "00100", "00100", "00100", "00100", "01110"),
-    "2": ("01110", "10001", "00001", "00010", "00100", "01000", "11111"),
-    "3": ("11110", "00001", "00001", "01110", "00001", "00001", "11110"),
-    "4": ("00010", "00110", "01010", "10010", "11111", "00010", "00010"),
-    "5": ("11111", "10000", "10000", "11110", "00001", "00001", "11110"),
-    "6": ("01110", "10000", "10000", "11110", "10001", "10001", "01110"),
-    "7": ("11111", "00001", "00010", "00100", "01000", "01000", "01000"),
-    "8": ("01110", "10001", "10001", "01110", "10001", "10001", "01110"),
-    "9": ("01110", "10001", "10001", "01111", "00001", "00001", "01110"),
-    ",": ("00000", "00000", "00000", "00000", "00110", "00100", "01000"),
-    ".": ("00000", "00000", "00000", "00000", "00000", "00110", "00110"),
-    " ": ("00000", "00000", "00000", "00000", "00000", "00000", "00000"),
-}
-
-
-def pixel_text(
-    x: int, y: int, value: str, scale: int, color: str
-) -> list[str]:
-    lines = []
-    advance = 6 * scale
-    for char_index, character in enumerate(value.upper()):
-        glyph = PIXEL_GLYPHS.get(character)
-        if glyph is None:
-            raise ValueError(f"Unsupported character in pixel text: {character!r}")
-        for row, pattern in enumerate(glyph):
-            column = 0
-            while column < len(pattern):
-                if pattern[column] == "0":
-                    column += 1
-                    continue
-                start = column
-                while column < len(pattern) and pattern[column] == "1":
-                    column += 1
-                lines.append(
-                    f'<rect x="{x + char_index * advance + start * scale}" '
-                    f'y="{y + row * scale}" width="{(column - start) * scale}" '
-                    f'height="{scale}" fill="{color}"/>'
-                )
-    return lines
-
-
 def write_profile_status(profile: dict) -> None:
     lines = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" '
@@ -178,99 +109,6 @@ def write_profile_status(profile: dict) -> None:
         "</svg>",
     ]
     (ASSETS / "profile-status.svg").write_text("\n".join(lines), encoding="utf-8")
-
-
-def write_player_profile(
-    profile: dict, repositories: list[dict], contribution_total: int
-) -> None:
-    stars = sum(repo.get("stargazers_count", 0) for repo in repositories)
-    metrics = [
-        ("CONTRIBUTION · 1 NĂM", contribution_total, COLORS["blue"]),
-        ("REPOSITORY CÔNG KHAI", profile.get("public_repos", 0), COLORS["purple"]),
-        ("STARS · REPOSITORY GỐC", stars, COLORS["green"]),
-    ]
-    lines = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="390" '
-        'viewBox="0 0 620 390" role="img" aria-label="Player Profile DAT CTER">',
-        "<title>Player Profile · DAT CTER</title>",
-        f'<path d="M14 2H606V6H612V10H616V14H618V376H614V382H610V386H606V388H14V384H8V380H4V376H2V14H6V8H10V4H14Z" fill="{COLORS["border"]}"/>',
-        f'<path d="M16 6H604V10H610V14H614V376H610V380H604V384H16V380H10V376H6V14H10V10H16Z" fill="{COLORS["background"]}"/>',
-        f'<rect x="18" y="5" width="12" height="4" fill="{COLORS["blue"]}"/>',
-        f'<rect x="34" y="5" width="12" height="4" fill="{COLORS["blue"]}"/>',
-        f'<rect x="50" y="5" width="12" height="4" fill="{COLORS["blue"]}"/>',
-        f'<rect x="66" y="5" width="12" height="4" fill="{COLORS["purple"]}"/>',
-        f'<rect x="82" y="5" width="12" height="4" fill="{COLORS["purple"]}"/>',
-        f'<rect x="98" y="5" width="12" height="4" fill="{COLORS["purple"]}"/>',
-        f'<rect x="25" y="22" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="31" y="28" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="25" y="34" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="19" y="28" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="470" y="15" width="126" height="27" fill="{COLORS["panel"]}" '
-        f'stroke="{COLORS["blue"]}" stroke-width="2"/>',
-        f'<text x="533" y="33" text-anchor="middle" fill="{COLORS["blue"]}" '
-        'font-family="Consolas, monospace" font-size="10" font-weight="700">'
-        "LEVEL 01 · TRANG TRÍ</text>",
-        f'<path d="M24 53H596" stroke="{COLORS["border"]}"/>',
-        f'<rect x="30" y="73" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="36" y="67" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="42" y="73" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="36" y="79" width="6" height="6" fill="{COLORS["purple"]}"/>',
-        f'<rect x="36" y="73" width="6" height="6" fill="{COLORS["blue"]}"/>',
-        f'<text x="32" y="119" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="11">SINH VIÊN CÔNG NGHỆ PHẦN MỀM · PTIT</text>',
-        f'<rect x="34" y="140" width="10" height="10" fill="{COLORS["green"]}"/>',
-        f'<text x="53" y="149" fill="{COLORS["green"]}" font-family="Consolas, monospace" '
-        'font-size="11" font-weight="700">TRẠNG THÁI · HỌC TẬP &amp; PHÁT TRIỂN</text>',
-        f'<text x="32" y="174" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="10">NHIỆM VỤ · HỌC HỎI, THỰC HÀNH VÀ HOÀN THÀNH DỰ ÁN</text>',
-        f'<text x="32" y="190" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="10">PROJECT LOG · REPOSITORY NỔI BẬT Ở BÊN DƯỚI</text>',
-    ]
-
-    card_width = 180
-    for index, (label, value, color) in enumerate(metrics):
-        x = 24 + index * 196
-        lines.extend(
-            [
-                f'<rect x="{x}" y="202" width="{card_width}" height="83" '
-                f'fill="{COLORS["border"]}"/>',
-                f'<rect x="{x + 2}" y="204" width="{card_width - 4}" height="79" '
-                f'fill="{COLORS["panel"]}"/>',
-                f'<rect x="{x + 150}" y="211" width="6" height="6" fill="{color}"/>',
-                f'<rect x="{x + 162}" y="211" width="6" height="6" fill="{color}"/>',
-                f'<rect x="{x + 156}" y="217" width="6" height="6" fill="{color}"/>',
-                f'<text x="{x + 14}" y="264" fill="{COLORS["muted"]}" '
-                'font-family="Consolas, monospace" font-size="9">'
-                f"{label}</text>",
-            ]
-        )
-
-    lines.extend(pixel_text(54, 19, "PLAYER PROFILE", 2, COLORS["text"]))
-    lines.extend(pixel_text(68, 67, "DAT CTER", 3, COLORS["text"]))
-    for index, (_, value, color) in enumerate(metrics):
-        x = 38 + index * 196
-        lines.extend(pixel_text(x, 218, f"{int(value):,}", 3, color))
-
-    for segment in range(10):
-        fill = COLORS["purple"] if segment < 4 else COLORS["panel"]
-        lines.append(
-            f'<rect x="{32 + segment * 50}" y="332" width="43" height="10" fill="{fill}"/>'
-        )
-
-    lines.extend(
-        [
-            f'<text x="32" y="320" fill="{COLORS["text"]}" '
-            'font-family="Consolas, monospace" font-size="10" font-weight="700">'
-            "EXP · TRANG TRÍ</text>",
-            f'<text x="575" y="344" text-anchor="end" fill="{COLORS["purple"]}" '
-            'font-family="Consolas, monospace" font-size="10">40%</text>',
-            f'<text x="32" y="370" fill="{COLORS["muted"]}" '
-            'font-family="Consolas, monospace" font-size="9">'
-            "SỐ LIỆU GITHUB · CẬP NHẬT HẰNG NGÀY</text>",
-            "</svg>",
-        ]
-    )
-    (ASSETS / "player-profile.svg").write_text("\n".join(lines), encoding="utf-8")
 
 
 def card_start(width: int, height: int, title: str) -> list[str]:
@@ -680,7 +518,6 @@ def main() -> None:
     days = parse_contributions(contribution_page)
     contribution_total = get_contribution_total(contribution_page, days)
     write_profile_status(profile)
-    write_player_profile(profile, repositories, contribution_total)
     write_stats(profile, repositories, contribution_total)
     write_languages(repositories)
     write_contributions(days)
