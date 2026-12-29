@@ -1,7 +1,9 @@
 <!-- DAT CTER | PIXEL RPG CHARACTER PROFILE -->
 
 <div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="DAT CTER, sinh viên Công nghệ phần mềm, trong bản đồ phiêu lưu pixel"/>
+  <picture>
+    <img src="./assets/banner.svg" width="100%" alt="DAT CTER, sinh viên Công nghệ phần mềm, trong bản đồ phiêu lưu pixel"/>
+  </picture>
 </div>
 
 ## Nhân vật chính
@@ -9,7 +11,9 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="./assets/pixel-character.gif" width="240" alt="Mascot DAT CTER mặc hoodie, tai nghe, laptop và mèo đồng hành"/>
+      <picture>
+        <img src="./assets/pixel-character.gif" width="240" alt="Mascot DAT CTER mặc hoodie, tai nghe, laptop và mèo đồng hành"/>
+      </picture>
     </td>
     <td width="70%" valign="middle">
       <h3>Đạt · DAT CTER</h3>
@@ -28,25 +32,33 @@
 </table>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=datllkk456-spec&amp;style=flat-square&amp;color=A855F7&amp;label=VISITOR+COUNT" alt="Số lượt xem hồ sơ"/>
+  <picture>
+    <img src="https://komarev.com/ghpvc/?username=datllkk456-spec&amp;style=flat-square&amp;color=A855F7&amp;label=VISITOR+COUNT" alt="Số lượt xem hồ sơ"/>
+  </picture>
 </div>
 
 ## Thuộc tính nhân vật
 
 <p align="center">
-  <img src="./assets/character-attributes.svg" width="100%" alt="Các thuộc tính công nghệ của DAT CTER"/>
+  <picture>
+    <img src="./assets/character-attributes.svg" width="100%" alt="Các thuộc tính công nghệ của DAT CTER"/>
+  </picture>
 </p>
 
 ## Túi đồ
 
 <p align="center">
-  <img src="./assets/inventory.svg" width="100%" alt="Túi đồ công nghệ và công cụ của DAT CTER"/>
+  <picture>
+    <img src="./assets/inventory.svg" width="100%" alt="Túi đồ công nghệ và công cụ của DAT CTER"/>
+  </picture>
 </p>
 
 **Ngôn ngữ &amp; công cụ đang sử dụng**
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css,fastapi,mysql,docker,git,github,linux,vscode,postman" alt="Python, Java, JavaScript, C, C++, HTML, CSS, FastAPI, MySQL, Docker, Git, GitHub, Linux, VS Code và Postman"/>
+  <picture>
+    <img src="https://skillicons.dev/icons?i=python,java,js,c,cpp,html,css,fastapi,mysql,docker,git,github,linux,vscode,postman" alt="Python, Java, JavaScript, C, C++, HTML, CSS, FastAPI, MySQL, Docker, Git, GitHub, Linux, VS Code và Postman"/>
+  </picture>
 </p>
 
 ## Nhật ký nhiệm vụ
@@ -89,7 +101,9 @@
 ## Thành tựu
 
 <p align="center">
-  <img src="./assets/achievements/quest-board.svg" width="100%" alt="Bảng thành tựu và mục tiêu đã xác minh từ dữ liệu GitHub công khai"/>
+  <picture>
+    <img src="./assets/achievements/quest-board.svg" width="100%" alt="Bảng thành tựu và mục tiêu đã xác minh từ dữ liệu GitHub công khai"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -99,7 +113,9 @@
 ## Bản đồ Contribution
 
 <p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="Lịch Contribution GitHub trong một năm qua"/>
+  <picture>
+    <img src="./assets/contributions.svg" width="100%" alt="Lịch Contribution GitHub trong một năm qua"/>
+  </picture>
 </p>
 
 <p align="center">
@@ -111,7 +127,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/activity-graph.svg" width="100%" alt="Hoạt động Contribution theo tháng"/>
+  <picture>
+    <img src="./assets/activity-graph.svg" width="100%" alt="Hoạt động Contribution theo tháng"/>
+  </picture>
 </p>
 
 ## Menu liên lạc
