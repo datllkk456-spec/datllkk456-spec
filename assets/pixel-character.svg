@@ -1,5 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="384" height="320" viewBox="0 0 384 320" role="img" aria-label="Nhân vật pixel trùm hoodie, làm việc trên laptop cùng mèo">
-  <title>DAT CTER · Pixel Developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="320" viewBox="0 0 384 320" role="img" aria-label="Nhân vật pixel lập trình trong căn phòng ban đêm cùng mèo">
+  <title>DAT CTER · Pixel Developer at work</title>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="384" height="320" fill="url(#room)"/>
+  <rect x="10" y="10" width="364" height="300" rx="12" fill="none" stroke="#30363D" stroke-width="2"/>
+  <g shape-rendering="crispEdges">
+    <rect x="24" y="30" width="72" height="104" fill="#161B22" stroke="#30363D" stroke-width="4"/>
+    <rect x="34" y="40" width="52" height="84" fill="#0D1117"/>
+    <path d="M34 96H86V124H34Z" fill="#202B3A"/>
+    <path d="M34 108H86V124H34Z" fill="#161B22"/>
+    <rect x="42" y="51" width="5" height="5" fill="#58A6FF"/>
+    <rect x="69" y="63" width="4" height="4" fill="#A855F7"/>
+    <rect x="55" y="77" width="4" height="4" fill="#58A6FF"/>
+    <g fill="#58A6FF">
+      <rect x="42" y="62" width="4" height="4">
+        <animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="76" y="47" width="4" height="4">
+        <animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.8s" repeatCount="indefinite"/>
+      <rect x="267" y="43" width="88" height="61" fill="#0D1117" stroke="#30363D" stroke-width="3"/>
+      <rect x="276" y="52" width="6" height="6" fill="#A855F7"/>
+      <rect x="287" y="52" width="6" height="6" fill="#58A6FF"/>
+      <rect x="298" y="52" width="40" height="4" fill="#30363D"/>
+      <rect x="278" y="67" width="25" height="4" fill="#58A6FF"/>
+      <rect x="308" y="67" width="32" height="4" fill="#A855F7"/>
+      <rect x="278" y="79" width="49" height="4" fill="#30363D"/>
+      <rect x="278" y="91" width="32" height="4" fill="#58A6FF">
+        <animate attributeName="width" values="14;32;22;32" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <g fill="#A855F7">
+      <rect x="116" y="29" width="5" height="5">
+        <animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="244" y="126" width="4" height="4">
+        <animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="363" y="166" width="5" height="5">
+        <animate attributeName="opacity" values=".25;1;.25" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
   <g shape-rendering="crispEdges">
     <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="3s" repeatCount="indefinite"/>
     <path d="M103 140V105H111V81H121V64H136V52H153V45H184V49H202V59H215V75H223V103H218V126H207V141H194V151H129V145H116V140Z" fill="#30363D"/>
@@ -32,19 +81,25 @@
     <rect x="148" y="186" width="43" height="6" fill="#58A6FF"/>
     <rect x="148" y="201" width="24" height="6" fill="#A855F7"/>
     <rect x="180" y="201" width="62" height="6" fill="#202B3A"/>
-    <rect x="148" y="216" width="78" height="5" fill="#30363D"/>
-    <rect x="148" y="229" width="53" height="5" fill="#30363D"/>
+    <rect x="148" y="216" width="78" height="5" fill="#30363D">
+      <animate attributeName="width" values="78;46;78" dur="2.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="148" y="229" width="53" height="5" fill="#30363D">
+      <animate attributeName="width" values="18;53;31;53" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
     <rect x="231" y="201" width="5" height="9" fill="#58A6FF">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
     <path d="M107 260H293L280 273H120Z" fill="#58A6FF"/>
-    <rect x="142" y="264" width="7" height="3" fill="#E6EDF3"/>
-    <rect x="157" y="264" width="7" height="3" fill="#E6EDF3"/>
-    <rect x="172" y="264" width="7" height="3" fill="#E6EDF3"/>
-    <rect x="187" y="264" width="7" height="3" fill="#E6EDF3"/>
-    <rect x="202" y="264" width="7" height="3" fill="#E6EDF3"/>
-    <rect x="217" y="264" width="7" height="3" fill="#E6EDF3"/>
-    <rect x="232" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <g fill="#E6EDF3">
+      <rect x="142" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#58A6FF;#E6EDF3" dur="1.4s" begin="0s" repeatCount="indefinite"/></rect>
+      <rect x="157" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#A855F7;#E6EDF3" dur="1.4s" begin=".2s" repeatCount="indefinite"/></rect>
+      <rect x="172" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#58A6FF;#E6EDF3" dur="1.4s" begin=".4s" repeatCount="indefinite"/></rect>
+      <rect x="187" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#A855F7;#E6EDF3" dur="1.4s" begin=".6s" repeatCount="indefinite"/></rect>
+      <rect x="202" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#58A6FF;#E6EDF3" dur="1.4s" begin=".8s" repeatCount="indefinite"/></rect>
+      <rect x="217" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#A855F7;#E6EDF3" dur="1.4s" begin="1s" repeatCount="indefinite"/></rect>
+      <rect x="232" y="264" width="7" height="3"><animate attributeName="fill" values="#E6EDF3;#58A6FF;#E6EDF3" dur="1.4s" begin="1.2s" repeatCount="indefinite"/></rect>
+    </g>
     <path d="M35 281H369V288H35Z" fill="#58A6FF"/>
     <path d="M45 288H359V296H45Z" fill="#0D1117"/>
   </g>

@@ -12,7 +12,7 @@
   <tr>
     <td width="30%" align="center" valign="middle">
       <picture>
-        <img src="https://pub-4976a79db284484f8d370de741d18cf9.r2.dev/codex-pets/pets/pixel-coder/preview.png" width="240" alt="Pixel Coder, nhân vật pixel mặc hoodie xanh của CodexPets.net" title="CodexPets.net · Pixel Coder · Free for personal use"/>
+        <img src="./assets/pixel-character.svg" width="100%" alt="Nhân vật pixel DAT CTER đang lập trình cùng mèo trong căn phòng ban đêm"/>
       </picture>
     </td>
     <td width="70%" valign="middle">
@@ -50,6 +50,14 @@
 <p align="center">
   <picture>
     <img src="./assets/inventory.svg" width="100%" alt="Túi đồ công nghệ và công cụ của DAT CTER"/>
+  </picture>
+</p>
+
+**Ngôn ngữ nổi bật trên các repository**
+
+<p align="center">
+  <picture>
+    <img src="./assets/top-languages.svg" width="100%" alt="Các ngôn ngữ chính trong những repository không phải fork"/>
   </picture>
 </p>
 

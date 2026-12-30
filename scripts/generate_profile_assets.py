@@ -84,6 +84,80 @@ def escape(value: object) -> str:
     return html.escape(str(value), quote=True)
 
 
+LANGUAGE_COLORS = {
+    "C": "#A8B9CC",
+    "C++": "#F34B7D",
+    "CSS": "#563D7C",
+    "HTML": "#E34C26",
+    "Java": "#B07219",
+    "JavaScript": "#F1E05A",
+    "Python": "#3572A5",
+    "TypeScript": "#3178C6",
+}
+
+
+def card_start(width: int, height: int, title: str) -> list[str]:
+    return [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+        f'viewBox="0 0 {width} {height}" role="img" aria-label="{escape(title)}">',
+        f"<title>{escape(title)}</title>",
+        "<defs><linearGradient id=\"edge\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\">"
+        f'<stop offset="0" stop-color="{COLORS["blue"]}"/>'
+        f'<stop offset="1" stop-color="{COLORS["purple"]}"/>'
+        "</linearGradient></defs>",
+        f'<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="16" '
+        f'fill="{COLORS["background"]}" stroke="{COLORS["border"]}" stroke-width="2"/>',
+        f'<rect x="1" y="1" width="{width - 2}" height="4" rx="2" fill="url(#edge)"/>',
+        f'<text x="28" y="39" fill="{COLORS["text"]}" font-family="Consolas, monospace" '
+        'font-size="16" font-weight="700" letter-spacing="1">'
+        f"{escape(title.upper())}</text>",
+    ]
+
+
+def write_languages(repositories: list[dict]) -> None:
+    languages = Counter(
+        repo["language"]
+        for repo in repositories
+        if isinstance(repo.get("language"), str) and repo["language"]
+    )
+    ranked = languages.most_common(5)
+    lines = card_start(700, 250, "Top languages")
+    lines.append(
+        f'<text x="28" y="64" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
+        'font-size="12">PRIMARY LANGUAGE PER ORIGINAL REPOSITORY</text>'
+    )
+
+    if ranked:
+        maximum = ranked[0][1]
+        for index, (language, count) in enumerate(ranked):
+            y = 101 + index * 29
+            color = LANGUAGE_COLORS.get(language, COLORS["purple"])
+            bar_width = round(355 * count / maximum)
+            lines.extend(
+                [
+                    f'<circle cx="34" cy="{y - 4}" r="5" fill="{color}"/>',
+                    f'<text x="49" y="{y}" fill="{COLORS["text"]}" '
+                    f'font-family="Consolas, monospace" font-size="13">{escape(language)}</text>',
+                    f'<rect x="250" y="{y - 12}" width="355" height="8" rx="4" '
+                    f'fill="{COLORS["panel"]}"/>',
+                    f'<rect x="250" y="{y - 12}" width="{bar_width}" height="8" rx="4" '
+                    f'fill="{color}"/>',
+                    f'<text x="650" y="{y}" text-anchor="end" fill="{COLORS["muted"]}" '
+                    f'font-family="Consolas, monospace" font-size="12">'
+                    f'{count} {"repo" if count == 1 else "repos"}</text>',
+                ]
+            )
+    else:
+        lines.append(
+            f'<text x="28" y="120" fill="{COLORS["muted"]}" '
+            'font-family="Consolas, monospace" font-size="13">'
+            "No public language data yet</text>"
+        )
+
+    lines.append("</svg>")
+    (ASSETS / "top-languages.svg").write_text("\n".join(lines), encoding="utf-8")
+
+
 def parse_contributions(page: str) -> list[dict]:
     tooltips = {}
     tooltip_pattern = re.compile(
@@ -358,6 +432,7 @@ def main() -> None:
     ).decode("utf-8", "replace")
     days = parse_contributions(contribution_page)
     contribution_total = get_contribution_total(contribution_page, days)
+    write_languages(repositories)
     write_contributions(days)
     write_activity(days)
     write_achievement_board(profile, repositories, contribution_total)

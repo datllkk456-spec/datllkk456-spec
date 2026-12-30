@@ -5,6 +5,11 @@
       <stop offset="0" stop-color="#111827"/>
       <stop offset="1" stop-color="#1E293B"/>
     </linearGradient>
+    <pattern id="floorTiles" width="96" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0H96M0 31H96M0 0V32M48 0V16M96 0V32" fill="none" stroke="#161B22" stroke-width="2"/>
+      <rect x="14" y="8" width="4" height="4" fill="#202B3A"/>
+      <rect x="70" y="22" width="4" height="4" fill="#202B3A"/>
+    </pattern>
     <clipPath id="greetingReveal" clipPathUnits="userSpaceOnUse">
       <rect x="600" y="169" width="260" height="34">
         <animate attributeName="width" from="0" to="260" dur="2.4s" begin="0s" fill="freeze"/>
@@ -13,6 +18,12 @@
   </defs>
   <rect width="1600" height="500" fill="url(#sky)"/>
   <rect y="368" width="1600" height="132" fill="#0D1117"/>
+  <rect y="368" width="1600" height="132" fill="url(#floorTiles)"/>
+  <path d="M0 372H1600" stroke="#30363D" stroke-width="4"/>
+  <path d="M625 500L735 368H865L975 500Z" fill="#111827" stroke="#30363D" stroke-width="4"/>
+  <path d="M800 390V500" fill="none" stroke="#58A6FF" stroke-width="4" stroke-dasharray="8 18" opacity=".6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-52" dur="3s" repeatCount="indefinite"/>
+  </path>
   <g fill="#58A6FF" opacity=".9">
     <animate attributeName="opacity" values=".55;.95;.55" dur="3s" repeatCount="indefinite"/>
     <rect x="62" y="92" width="8" height="8"/><rect x="124" y="136" width="8" height="8"/>
