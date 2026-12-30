@@ -1,26 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400" viewBox="0 0 840 400" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="470" viewBox="0 0 840 470" role="img" aria-labelledby="title description">
   <title id="title">DAT CTER terminal profile</title>
   <desc id="description">Đạt là sinh viên Công nghệ phần mềm tại PTIT, đang học, thực hành và hoàn thiện dự án cá nhân. Công cụ gồm Python, Java, JavaScript, C/C++, Git và Linux. Đạt quan tâm đến DevOps và AI Agents.</desc>
-  <rect x="1" y="1" width="838" height="398" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <rect x="1" y="1" width="838" height="468" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
   <path d="M1 13a12 12 0 0 1 12-12h814a12 12 0 0 1 12 12v39H1z" fill="#161B22"/>
   <path d="M1 52h838" stroke="#30363D"/>
   <circle cx="25" cy="27" r="6" fill="#FF5F56"/>
   <circle cx="46" cy="27" r="6" fill="#FFBD2E"/>
   <circle cx="67" cy="27" r="6" fill="#27C93F"/>
-  <text x="420" y="32" text-anchor="middle" fill="#8B949E" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">dat@ptit: ~/profile</text>
-  <text x="28" y="91" fill="#3FB950" font-family="Consolas, 'Liberation Mono', monospace" font-size="17">$ whoami</text>
-  <text x="28" y="119" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700">Đạt · DAT CTER</text>
-  <text x="28" y="157" fill="#3FB950" font-family="Consolas, 'Liberation Mono', monospace" font-size="17">$ cat profile.txt</text>
-  <text x="28" y="188" fill="#58A6FF" font-family="Consolas, 'Liberation Mono', monospace" font-size="15">chức danh</text>
-  <text x="142" y="188" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="15">: Sinh viên Công nghệ phần mềm tại PTIT</text>
-  <text x="28" y="216" fill="#58A6FF" font-family="Consolas, 'Liberation Mono', monospace" font-size="15">nhiệm vụ</text>
-  <text x="142" y="216" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="15">: Học, thực hành và hoàn thiện dự án cá nhân</text>
-  <text x="28" y="244" fill="#58A6FF" font-family="Consolas, 'Liberation Mono', monospace" font-size="15">hành trang</text>
-  <text x="142" y="244" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="15">: Python · Java · JavaScript · C/C++ · Git · Linux</text>
-  <text x="28" y="283" fill="#3FB950" font-family="Consolas, 'Liberation Mono', monospace" font-size="17">$ echo $INTRO</text>
-  <text x="28" y="311" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">Xin chào, mình là Đạt — một lập trình viên đang khám phá nhiều</text>
-  <text x="28" y="333" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">mảng công nghệ và xây dựng nền tảng qua các dự án thực tế.</text>
-  <text x="28" y="361" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">Quan tâm đến DevOps và AI Agents. Hành trình vẫn đang tiếp diễn,</text>
-  <text x="28" y="383" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="14">không phải bảng xếp hạng kỹ năng.</text>
-  <rect x="330" y="371" width="9" height="15" fill="#3FB950"/>
+  <text x="420" y="32" text-anchor="middle" fill="#8B949E" font-family="Consolas, 'Liberation Mono', monospace" font-size="16">dat@ptit: ~/profile</text>
+  <text x="28" y="91" fill="#3FB950" font-family="Consolas, 'Liberation Mono', monospace" font-size="20">$ whoami</text>
+  <text x="28" y="123" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700">Đạt · DAT CTER</text>
+  <text x="28" y="165" fill="#3FB950" font-family="Consolas, 'Liberation Mono', monospace" font-size="20">$ cat profile.txt</text>
+  <text x="28" y="202" fill="#58A6FF" font-family="Consolas, 'Liberation Mono', monospace" font-size="18">chức danh</text>
+  <text x="142" y="202" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="18">: Sinh viên Công nghệ phần mềm tại PTIT</text>
+  <text x="28" y="234" fill="#58A6FF" font-family="Consolas, 'Liberation Mono', monospace" font-size="18">nhiệm vụ</text>
+  <text x="142" y="234" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="18">: Học, thực hành và hoàn thiện dự án cá nhân</text>
+  <text x="28" y="266" fill="#58A6FF" font-family="Consolas, 'Liberation Mono', monospace" font-size="18">hành trang</text>
+  <text x="142" y="266" fill="#E6EDF3" font-family="Consolas, 'Liberation Mono', monospace" font-size="18">: Python · Java · JavaScript · C/C++ · Git · Linux</text>
+  <text x="28" y="307" fill="#3FB950" font-family="Consolas, 'Liberation Mono', monospace" font-size="20">$ echo $INTRO</text>
+  <text x="28" y="339" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">Xin chào, mình là Đạt — một lập trình viên đang khám phá</text>
+  <text x="28" y="365" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">nhiều mảng công nghệ và xây dựng nền tảng bằng cách tạo ra</text>
+  <text x="28" y="391" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">các dự án thực tế.</text>
+  <text x="28" y="423" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">Hiện tại mình quan tâm đến DevOps và AI Agents. Hành trình này</text>
+  <text x="28" y="449" fill="#C9D1D9" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">vẫn đang tiếp diễn, không phải bảng xếp hạng kỹ năng.</text>
+  <rect x="597" y="433" width="11" height="19" fill="#3FB950">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 </svg>
