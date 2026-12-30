@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="320" viewBox="0 0 384 320" role="img" aria-label="Nhân vật pixel trùm hoodie, làm việc trên laptop cùng mèo">
+  <title>DAT CTER · Pixel Developer</title>
+  <g shape-rendering="crispEdges">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="3s" repeatCount="indefinite"/>
+    <path d="M103 140V105H111V81H121V64H136V52H153V45H184V49H202V59H215V75H223V103H218V126H207V141H194V151H129V145H116V140Z" fill="#30363D"/>
+    <path d="M118 126V96H125V76H137V64H152V57H182V62H197V73H207V94H212V119H203V131H190V140H136V133H124V126Z" fill="#161B22"/>
+    <path d="M134 114V86H141V77H151V72H180V77H190V86H198V112H193V128H185V135H145V130H137V121H134Z" fill="#C49A84"/>
+    <path d="M131 93V73H141V65H153V60H181V65H193V74H201V91H191V85H181V90H164V84H151V92H140V99H131Z" fill="#0D1117"/>
+    <path d="M143 68H155V73H170V67H184V73H191V80H178V85H159V80H145V86H136V76H143Z" fill="#202B3A"/>
+    <path d="M146 97H158V100H146ZM175 97H187V100H175Z" fill="#30363D"/>
+    <rect x="149" y="101" width="8" height="4" fill="#0D1117"/>
+    <rect x="178" y="101" width="8" height="4" fill="#0D1117"/>
+    <rect x="152" y="101" width="3" height="2" fill="#E6EDF3"/>
+    <rect x="181" y="101" width="3" height="2" fill="#E6EDF3"/>
+    <path d="M164 106H169V112H166V116H161V112H164Z" fill="#A57F6D"/>
+    <path d="M157 122H174V125H157Z" fill="#805F56"/>
+    <rect x="159" y="122" width="12" height="2" fill="#C49A84"/>
+    <path d="M140 130H187V143H140Z" fill="#C49A84"/>
+    <path d="M111 146H133V155H119V166H107V181H96V203H84V181H91V161H101V151H111Z" fill="#202B3A"/>
+    <path d="M188 145H211V153H225V165H238V182H251V201H238V188H225V175H211V163H188Z" fill="#202B3A"/>
+    <path d="M117 153H137V162H127V173H115V185H105V206H93V184H100V168H109V157H117Z" fill="#30363D"/>
+    <path d="M192 153H209V161H221V172H233V185H242V205H230V190H220V179H207V168H192Z" fill="#30363D"/>
+    <path d="M136 141H190V151H202V162H187V169H141V160H128V150H136Z" fill="#161B22"/>
+    <path d="M151 146V164" stroke="#58A6FF" stroke-width="3"/>
+    <path d="M179 146V164" stroke="#A855F7" stroke-width="3"/>
+    <path d="M119 247H138V257H126V263H115V256H110V250Z" fill="#C49A84"/>
+    <path d="M231 247H249V253H244V261H232V257H225V251Z" fill="#C49A84"/>
+    <rect x="132" y="251" width="7" height="5" fill="#A57F6D"/>
+    <rect x="231" y="251" width="7" height="5" fill="#A57F6D"/>
+    <path d="M128 166H272V257H128Z" fill="#30363D"/>
+    <path d="M136 174H264V248H136Z" fill="#0D1117"/>
+    <rect x="148" y="186" width="43" height="6" fill="#58A6FF"/>
+    <rect x="148" y="201" width="24" height="6" fill="#A855F7"/>
+    <rect x="180" y="201" width="62" height="6" fill="#202B3A"/>
+    <rect x="148" y="216" width="78" height="5" fill="#30363D"/>
+    <rect x="148" y="229" width="53" height="5" fill="#30363D"/>
+    <rect x="231" y="201" width="5" height="9" fill="#58A6FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M107 260H293L280 273H120Z" fill="#58A6FF"/>
+    <rect x="142" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <rect x="157" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <rect x="172" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <rect x="187" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <rect x="202" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <rect x="217" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <rect x="232" y="264" width="7" height="3" fill="#E6EDF3"/>
+    <path d="M35 281H369V288H35Z" fill="#58A6FF"/>
+    <path d="M45 288H359V296H45Z" fill="#0D1117"/>
+  </g>
+  <g shape-rendering="crispEdges">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 343 234;8 343 234;0 343 234" dur="1.6s" repeatCount="indefinite"/>
+      <path d="M335 249V235H342V219H350V226H346V241Z" fill="#30363D"/>
+      <rect x="344" y="225" width="5" height="12" fill="#58A6FF"/>
+    </g>
+    <path d="M303 250V232H310V220H319V229H334V220H343V232H351V250H344V261H311V256Z" fill="#161B22"/>
+    <rect x="311" y="237" width="34" height="16" fill="#30363D"/>
+    <rect x="316" y="241" width="6" height="5" fill="#E6EDF3"/>
+    <rect x="333" y="241" width="6" height="5" fill="#E6EDF3"/>
+    <rect x="324" y="248" width="4" height="3" fill="#A855F7"/>
+    <rect x="319" y="256" width="7" height="12" fill="#202B3A"/>
+    <rect x="335" y="256" width="7" height="12" fill="#202B3A"/>
+  </g>
+</svg>

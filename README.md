@@ -12,7 +12,7 @@
   <tr>
     <td width="30%" align="center" valign="middle">
       <picture>
-        <img src="./assets/pixel-character.gif" width="240" alt="Mascot DAT CTER mặc hoodie, tai nghe, laptop và mèo đồng hành"/>
+        <img src="https://pub-4976a79db284484f8d370de741d18cf9.r2.dev/codex-pets/pets/pixel-coder/preview.png" width="240" alt="Pixel Coder, nhân vật pixel mặc hoodie xanh của CodexPets.net" title="CodexPets.net · Pixel Coder · Free for personal use"/>
       </picture>
     </td>
     <td width="70%" valign="middle">
