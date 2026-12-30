@@ -109,7 +109,7 @@ def card_start(width: int, height: int, title: str) -> list[str]:
         f'fill="{COLORS["background"]}" stroke="{COLORS["border"]}" stroke-width="2"/>',
         f'<rect x="1" y="1" width="{width - 2}" height="4" rx="2" fill="url(#edge)"/>',
         f'<text x="28" y="39" fill="{COLORS["text"]}" font-family="Consolas, monospace" '
-        'font-size="16" font-weight="700" letter-spacing="1">'
+        'font-size="19" font-weight="700" letter-spacing="1">'
         f"{escape(title.upper())}</text>",
     ]
 
@@ -235,13 +235,13 @@ def write_contributions(days: list[dict]) -> None:
             streak = 0
         previous_date = day["date"]
 
-    cell = 11
-    gap = 4
+    cell = 13
+    gap = 5
     step = cell + gap
-    x_start = 83
-    y_start = 126
-    width = 1020
-    height = 270
+    x_start = 80
+    y_start = 160
+    width = 1100
+    height = 324
     palette = [
         COLORS["panel"],
         "#203553",
@@ -252,7 +252,7 @@ def write_contributions(days: list[dict]) -> None:
     lines = card_start(width, height, "Contribution quest")
     lines.append(
         f'<text x="28" y="62" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="12">LAST YEAR · PUBLIC GITHUB CONTRIBUTIONS</text>'
+        'font-size="14">LAST YEAR · PUBLIC GITHUB CONTRIBUTIONS</text>'
     )
     metrics = [
         ("TOTAL CONTRIBUTIONS", f"{total:,}"),
@@ -260,17 +260,17 @@ def write_contributions(days: list[dict]) -> None:
         ("LONGEST STREAK", f"{longest_streak} days"),
     ]
     for index, (label, value) in enumerate(metrics):
-        x = 28 + index * 322
+        x = 32 + index * 345
         lines.extend(
             [
-                f'<rect x="{x}" y="74" width="300" height="34" rx="8" '
+                f'<rect x="{x}" y="79" width="320" height="50" rx="8" '
                 f'fill="{COLORS["panel"]}" stroke="{COLORS["border"]}"/>',
-                f'<text x="{x + 12}" y="95" fill="{COLORS["muted"]}" '
-                'font-family="Consolas, monospace" font-size="10">'
+                f'<text x="{x + 14}" y="109" fill="{COLORS["muted"]}" '
+                'font-family="Consolas, monospace" font-size="13">'
                 f"{label}</text>",
-                f'<text x="{x + 288}" y="96" text-anchor="end" '
+                f'<text x="{x + 306}" y="111" text-anchor="end" '
                 f'fill="{COLORS["purple"]}" font-family="Consolas, monospace" '
-                f'font-size="14" font-weight="700">{value}</text>',
+                f'font-size="19" font-weight="700">{value}</text>',
             ]
         )
 
@@ -284,8 +284,8 @@ def write_contributions(days: list[dict]) -> None:
         month_key = (day["date"].year, day["date"].month)
         if day["date"].day == 1 and month_key not in months_seen:
             lines.append(
-                f'<text x="{x}" y="120" fill="{COLORS["muted"]}" '
-                f'font-family="Consolas, monospace" font-size="10">'
+                f'<text x="{x}" y="151" fill="{COLORS["muted"]}" '
+                f'font-family="Consolas, monospace" font-size="13">'
                 f'{day["date"].strftime("%b")}</text>'
             )
             months_seen.add(month_key)
@@ -299,23 +299,23 @@ def write_contributions(days: list[dict]) -> None:
         y = y_start + row * step + 9
         lines.append(
             f'<text x="28" y="{y}" fill="{COLORS["muted"]}" '
-            f'font-family="Consolas, monospace" font-size="10">{label}</text>'
+            f'font-family="Consolas, monospace" font-size="12">{label}</text>'
         )
 
-    legend_x = width - 154
-    legend_y = height - 30
+    legend_x = width - 170
+    legend_y = height - 31
     lines.append(
-        f'<text x="{legend_x - 43}" y="{legend_y + 10}" fill="{COLORS["muted"]}" '
-        'font-family="Consolas, monospace" font-size="10">LESS</text>'
+        f'<text x="{legend_x - 43}" y="{legend_y + 11}" fill="{COLORS["muted"]}" '
+        'font-family="Consolas, monospace" font-size="12">LESS</text>'
     )
     for level, color in enumerate(palette):
         lines.append(
-            f'<rect x="{legend_x + level * 16}" y="{legend_y}" width="11" height="11" '
+            f'<rect x="{legend_x + level * 16}" y="{legend_y}" width="13" height="13" '
             f'rx="2" fill="{color}"/>'
         )
     lines.append(
-        f'<text x="{legend_x + 91}" y="{legend_y + 10}" fill="{COLORS["muted"]}" '
-        'font-family="Consolas, monospace" font-size="10">MORE</text>'
+        f'<text x="{legend_x + 91}" y="{legend_y + 11}" fill="{COLORS["muted"]}" '
+        'font-family="Consolas, monospace" font-size="12">MORE</text>'
     )
     lines.append("</svg>")
     (ASSETS / "contributions.svg").write_text("\n".join(lines), encoding="utf-8")
