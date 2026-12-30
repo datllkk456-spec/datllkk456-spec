@@ -114,10 +114,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <sub>Các mục tiêu trong tương lai không được hiển thị như thành tựu đã mở khóa.</sub>
-</p>
-
 ## Bản đồ Contribution
 
 <p align="center">
