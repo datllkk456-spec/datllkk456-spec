@@ -16,17 +16,9 @@
       </picture>
     </td>
     <td width="70%" valign="middle">
-      <h3>Đạt · DAT CTER</h3>
-      <p><strong>Chức danh:</strong> Sinh viên Công nghệ phần mềm tại PTIT</p>
-      <p><strong>Nhiệm vụ hiện tại:</strong> Học, thực hành và hoàn thiện dự án cá nhân</p>
-      <p><strong>Hành trang:</strong> Python · Java · JavaScript · C/C++ · Git · Linux</p>
-      <br/>
-      <p>
-        Xin chào, mình là Đạt — một lập trình viên đang khám phá nhiều mảng công nghệ và xây dựng nền tảng bằng cách tạo ra các dự án thực tế.
-      </p>
-      <p>
-        Hiện tại mình quan tâm đến DevOps và AI Agents. Hành trình này vẫn đang tiếp diễn, không phải bảng xếp hạng kỹ năng.
-      </p>
+      <picture>
+        <img src="./assets/profile-terminal.svg" width="100%" alt="Terminal giới thiệu Đạt, sinh viên Công nghệ phần mềm tại PTIT; đang học, thực hành và hoàn thiện dự án cá nhân với Python, Java, JavaScript, C/C++, Git và Linux; quan tâm đến DevOps và AI Agents."/>
+      </picture>
     </td>
   </tr>
 </table>
