@@ -21,14 +21,6 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: datllkk456-spec
-          outputs: |
-            assets/snake.svg?color_snake=%2358A6FF&color_dots=%23161B22,%23202B3A,%232D5A8E,%2358A6FF,%23A855F7
-            assets/snake-dark.svg?palette=github-dark&color_snake=%23A855F7&color_dots=%230D1117,%23161B22,%23202B3A,%2358A6FF,%23A855F7
-
       - name: Generate GitHub dashboard from public data
         run: python scripts/generate_profile_assets.py
         env:
@@ -39,4 +31,4 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh profile dashboard"
-          file_pattern: assets/*.svg assets/achievements/*.svg assets/icons/*.svg
+          file_pattern: assets/contributions.svg assets/top-languages.svg assets/achievements/quest-board.svg

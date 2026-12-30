@@ -25,7 +25,7 @@
         Xin chào, mình là Đạt — một lập trình viên đang khám phá nhiều mảng công nghệ và xây dựng nền tảng bằng cách tạo ra các dự án thực tế.
       </p>
       <p>
-        Hiện tại mình quan tâm đến Backend, DevOps và AI Agents. Hành trình này vẫn đang tiếp diễn, không phải bảng xếp hạng kỹ năng.
+        Hiện tại mình quan tâm đến DevOps và AI Agents. Hành trình này vẫn đang tiếp diễn, không phải bảng xếp hạng kỹ năng.
       </p>
     </td>
   </tr>
@@ -122,21 +122,7 @@
 
 <p align="center">
   <picture>
-    <img src="./assets/contributions.svg" width="100%" alt="Lịch Contribution GitHub trong một năm qua"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/datllkk456-spec/datllkk456-spec/main/assets/snake-dark.svg" width="100%" alt="Rắn pixel chạy qua bản đồ Contribution GitHub"/>
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <img src="./assets/activity-graph.svg" width="100%" alt="Hoạt động Contribution theo tháng"/>
+    <img src="./assets/contributions.svg" width="100%" alt="Lịch đóng góp một năm kèm tổng đóng góp, ngày hoạt động và chuỗi hoạt động dài nhất"/>
   </picture>
 </p>
 

@@ -8,7 +8,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -217,14 +217,31 @@ def get_contribution_total(page: str, days: list[dict]) -> int:
 
 
 def write_contributions(days: list[dict]) -> None:
-    start = min(day["date"] for day in days)
+    ordered_days = sorted(days, key=lambda day: day["date"])
+    start = ordered_days[0]["date"]
+    total = sum(day["count"] for day in ordered_days)
+    active_days = sum(day["count"] > 0 for day in ordered_days)
+    streak = 0
+    longest_streak = 0
+    previous_date = None
+    for day in ordered_days:
+        if day["count"] > 0:
+            if previous_date == day["date"] - timedelta(days=1):
+                streak += 1
+            else:
+                streak = 1
+            longest_streak = max(longest_streak, streak)
+        else:
+            streak = 0
+        previous_date = day["date"]
+
     cell = 11
     gap = 4
     step = cell + gap
     x_start = 83
-    y_start = 82
+    y_start = 126
     width = 1020
-    height = 210
+    height = 270
     palette = [
         COLORS["panel"],
         "#203553",
@@ -232,14 +249,33 @@ def write_contributions(days: list[dict]) -> None:
         COLORS["blue"],
         COLORS["purple"],
     ]
-    lines = card_start(width, height, "Contribution graph")
+    lines = card_start(width, height, "Contribution quest")
     lines.append(
         f'<text x="28" y="62" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="12">LAST YEAR · PUBLIC GITHUB CONTRIBUTION CALENDAR</text>'
+        'font-size="12">LAST YEAR · PUBLIC GITHUB CONTRIBUTIONS</text>'
     )
+    metrics = [
+        ("TOTAL CONTRIBUTIONS", f"{total:,}"),
+        ("ACTIVE DAYS", str(active_days)),
+        ("LONGEST STREAK", f"{longest_streak} days"),
+    ]
+    for index, (label, value) in enumerate(metrics):
+        x = 28 + index * 322
+        lines.extend(
+            [
+                f'<rect x="{x}" y="74" width="300" height="34" rx="8" '
+                f'fill="{COLORS["panel"]}" stroke="{COLORS["border"]}"/>',
+                f'<text x="{x + 12}" y="95" fill="{COLORS["muted"]}" '
+                'font-family="Consolas, monospace" font-size="10">'
+                f"{label}</text>",
+                f'<text x="{x + 288}" y="96" text-anchor="end" '
+                f'fill="{COLORS["purple"]}" font-family="Consolas, monospace" '
+                f'font-size="14" font-weight="700">{value}</text>',
+            ]
+        )
 
     months_seen = set()
-    for day in days:
+    for day in ordered_days:
         offset = (day["date"] - start).days
         column = offset // 7
         row = (day["date"].weekday() + 1) % 7
@@ -248,7 +284,7 @@ def write_contributions(days: list[dict]) -> None:
         month_key = (day["date"].year, day["date"].month)
         if day["date"].day == 1 and month_key not in months_seen:
             lines.append(
-                f'<text x="{x}" y="77" fill="{COLORS["muted"]}" '
+                f'<text x="{x}" y="120" fill="{COLORS["muted"]}" '
                 f'font-family="Consolas, monospace" font-size="10">'
                 f'{day["date"].strftime("%b")}</text>'
             )
@@ -267,91 +303,22 @@ def write_contributions(days: list[dict]) -> None:
         )
 
     legend_x = width - 154
+    legend_y = height - 30
     lines.append(
-        f'<text x="{legend_x - 43}" y="196" fill="{COLORS["muted"]}" '
+        f'<text x="{legend_x - 43}" y="{legend_y + 10}" fill="{COLORS["muted"]}" '
         'font-family="Consolas, monospace" font-size="10">LESS</text>'
     )
     for level, color in enumerate(palette):
         lines.append(
-            f'<rect x="{legend_x + level * 16}" y="185" width="11" height="11" '
+            f'<rect x="{legend_x + level * 16}" y="{legend_y}" width="11" height="11" '
             f'rx="2" fill="{color}"/>'
         )
     lines.append(
-        f'<text x="{legend_x + 91}" y="196" fill="{COLORS["muted"]}" '
+        f'<text x="{legend_x + 91}" y="{legend_y + 10}" fill="{COLORS["muted"]}" '
         'font-family="Consolas, monospace" font-size="10">MORE</text>'
     )
     lines.append("</svg>")
     (ASSETS / "contributions.svg").write_text("\n".join(lines), encoding="utf-8")
-
-
-def write_activity(days: list[dict]) -> None:
-    now = date.today()
-    month_keys = []
-    year, month = now.year, now.month
-    for _ in range(12):
-        month_keys.append((year, month))
-        month -= 1
-        if month == 0:
-            year -= 1
-            month = 12
-    month_keys.reverse()
-    totals = Counter(
-        (day["date"].year, day["date"].month) for day in days for _ in range(day["count"])
-    )
-    values = [totals[key] for key in month_keys]
-    labels = [date(key[0], key[1], 1).strftime("%b") for key in month_keys]
-
-    width, height = 1020, 280
-    left, top, chart_width, chart_height = 68, 90, 900, 125
-    max_value = max(values, default=0) or 1
-    step = chart_width / 12
-    lines = card_start(width, height, "Contribution activity")
-    lines.append(
-        f'<text x="28" y="64" fill="{COLORS["muted"]}" font-family="Consolas, monospace" '
-        'font-size="12">MONTHLY CONTRIBUTIONS · LAST 12 CALENDAR MONTHS</text>'
-    )
-
-    for tick in range(4):
-        y = top + chart_height - tick * chart_height / 3
-        lines.append(
-            f'<line x1="{left}" y1="{y:.1f}" x2="{left + chart_width}" y2="{y:.1f}" '
-            f'stroke="{COLORS["border"]}" stroke-width="1"/>'
-        )
-
-    points = []
-    bar_width = 34
-    for index, (label, value) in enumerate(zip(labels, values)):
-        x = left + index * step + (step - bar_width) / 2
-        bar_height = chart_height * value / max_value if value else 2
-        y = top + chart_height - bar_height
-        color = COLORS["blue"] if index % 2 == 0 else COLORS["purple"]
-        lines.append(
-            f'<rect x="{x:.1f}" y="{y:.1f}" width="{bar_width}" height="{bar_height:.1f}" '
-            f'rx="4" fill="{color}"><title>{label}: {value} contributions</title></rect>'
-        )
-        points.append((x + bar_width / 2, y))
-        lines.append(
-            f'<text x="{x + bar_width / 2:.1f}" y="239" text-anchor="middle" '
-            f'fill="{COLORS["muted"]}" font-family="Consolas, monospace" font-size="11">'
-            f"{label}</text>"
-        )
-
-    if len(points) > 1:
-        path = " ".join(
-            ("M" if index == 0 else "L") + f" {x:.1f} {y:.1f}"
-            for index, (x, y) in enumerate(points)
-        )
-        lines.append(
-            f'<path d="{path}" fill="none" stroke="{COLORS["text"]}" '
-            'stroke-opacity="0.4" stroke-width="2"/>'
-        )
-        for x, y in points:
-            lines.append(
-                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="{COLORS["text"]}"/>'
-            )
-
-    lines.append("</svg>")
-    (ASSETS / "activity-graph.svg").write_text("\n".join(lines), encoding="utf-8")
 
 
 def write_achievement_board(profile: dict, repositories: list[dict], contribution_total: int) -> None:
@@ -434,7 +401,6 @@ def main() -> None:
     contribution_total = get_contribution_total(contribution_page, days)
     write_languages(repositories)
     write_contributions(days)
-    write_activity(days)
     write_achievement_board(profile, repositories, contribution_total)
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     print(f"Generated profile analytics for {USERNAME} from public GitHub data ({updated}).")
