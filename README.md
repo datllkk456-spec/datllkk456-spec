@@ -12,7 +12,7 @@
   <tr>
     <td width="30%" align="center" valign="middle">
       <picture>
-        <img src="./assets/pixel-character.svg" width="100%" alt="Nhân vật pixel DAT CTER đang lập trình cùng mèo trong căn phòng ban đêm"/>
+        <img src="./assets/pixel-character.gif" width="100%" alt="Pixel Coder mặc hoodie xanh" title="CodexPets.net · Pixel Coder · Free for personal use"/>
       </picture>
     </td>
     <td width="70%" valign="middle">
