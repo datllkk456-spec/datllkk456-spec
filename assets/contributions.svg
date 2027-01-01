@@ -7,7 +7,7 @@
 <text x="28" y="62" fill="#C9D1D9" font-family="Consolas, monospace" font-size="16">LAST YEAR · PUBLIC GITHUB CONTRIBUTIONS</text>
 <rect x="32" y="79" width="320" height="50" rx="8" fill="#161B22" stroke="#30363D"/>
 <text x="46" y="109" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">TOTAL CONTRIBUTIONS</text>
-<text x="338" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">698</text>
+<text x="338" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">699</text>
 <rect x="377" y="79" width="320" height="50" rx="8" fill="#161B22" stroke="#30363D"/>
 <text x="391" y="109" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">ACTIVE DAYS</text>
 <text x="683" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">139</text>
@@ -394,7 +394,9 @@
 <rect x="1068" y="179" width="14" height="14" rx="2" fill="#A855F7"><title>21 contributions on December 28th.</title></rect>
 <rect x="1068" y="198" width="14" height="14" rx="2" fill="#58A6FF"><title>15 contributions on December 29th.</title></rect>
 <rect x="1068" y="217" width="14" height="14" rx="2" fill="#A855F7"><title>17 contributions on December 30th.</title></rect>
-<rect x="1068" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>10 contributions on December 31st.</title></rect>
+<rect x="1068" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>11 contributions on December 31st.</title></rect>
+<text x="1068" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Jan</text>
+<rect x="1068" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 1st.</title></rect>
 <text x="28" y="188" fill="#C9D1D9" font-family="Consolas, monospace" font-size="14">M</text>
 <text x="28" y="226" fill="#C9D1D9" font-family="Consolas, monospace" font-size="14">W</text>
 <text x="28" y="264" fill="#C9D1D9" font-family="Consolas, monospace" font-size="14">F</text>
