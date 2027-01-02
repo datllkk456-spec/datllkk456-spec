@@ -7,13 +7,13 @@
 <text x="28" y="62" fill="#C9D1D9" font-family="Consolas, monospace" font-size="16">LAST YEAR · PUBLIC GITHUB CONTRIBUTIONS</text>
 <rect x="32" y="79" width="320" height="50" rx="8" fill="#161B22" stroke="#30363D"/>
 <text x="46" y="109" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">TOTAL CONTRIBUTIONS</text>
-<text x="338" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">699</text>
+<text x="338" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">624</text>
 <rect x="377" y="79" width="320" height="50" rx="8" fill="#161B22" stroke="#30363D"/>
 <text x="391" y="109" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">ACTIVE DAYS</text>
-<text x="683" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">139</text>
+<text x="683" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">135</text>
 <rect x="722" y="79" width="320" height="50" rx="8" fill="#161B22" stroke="#30363D"/>
 <text x="736" y="109" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">LONGEST STREAK</text>
-<text x="1028" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">14 days</text>
+<text x="1028" y="111" text-anchor="end" fill="#A855F7" font-family="Consolas, monospace" font-size="23" font-weight="700">8 days</text>
 <rect x="80" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 28th.</title></rect>
 <rect x="80" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 29th.</title></rect>
 <rect x="80" y="198" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 30th.</title></rect>
@@ -23,7 +23,7 @@
 <rect x="80" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 2nd.</title></rect>
 <rect x="80" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 3rd.</title></rect>
 <rect x="99" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 4th.</title></rect>
-<rect x="99" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 5th.</title></rect>
+<rect x="99" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on January 5th.</title></rect>
 <rect x="99" y="198" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 6th.</title></rect>
 <rect x="99" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 7th.</title></rect>
 <rect x="99" y="236" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 8th.</title></rect>
@@ -149,39 +149,39 @@
 <rect x="422" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on May 4th.</title></rect>
 <rect x="422" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on May 5th.</title></rect>
 <rect x="422" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>7 contributions on May 6th.</title></rect>
-<rect x="422" y="236" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on May 7th.</title></rect>
-<rect x="422" y="255" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on May 8th.</title></rect>
+<rect x="422" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on May 7th.</title></rect>
+<rect x="422" y="255" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on May 8th.</title></rect>
 <rect x="422" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 9th.</title></rect>
 <rect x="441" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 10th.</title></rect>
 <rect x="441" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on May 11th.</title></rect>
 <rect x="441" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on May 12th.</title></rect>
-<rect x="441" y="217" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on May 13th.</title></rect>
+<rect x="441" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on May 13th.</title></rect>
 <rect x="441" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on May 14th.</title></rect>
-<rect x="441" y="255" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on May 15th.</title></rect>
+<rect x="441" y="255" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on May 15th.</title></rect>
 <rect x="441" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 16th.</title></rect>
 <rect x="460" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 17th.</title></rect>
-<rect x="460" y="179" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on May 18th.</title></rect>
+<rect x="460" y="179" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on May 18th.</title></rect>
 <rect x="460" y="198" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on May 19th.</title></rect>
 <rect x="460" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 20th.</title></rect>
 <rect x="460" y="236" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 21st.</title></rect>
 <rect x="460" y="255" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on May 22nd.</title></rect>
 <rect x="460" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 23rd.</title></rect>
 <rect x="479" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 24th.</title></rect>
-<rect x="479" y="179" width="14" height="14" rx="2" fill="#58A6FF"><title>14 contributions on May 25th.</title></rect>
+<rect x="479" y="179" width="14" height="14" rx="2" fill="#A855F7"><title>14 contributions on May 25th.</title></rect>
 <rect x="479" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on May 26th.</title></rect>
-<rect x="479" y="217" width="14" height="14" rx="2" fill="#58A6FF"><title>12 contributions on May 27th.</title></rect>
+<rect x="479" y="217" width="14" height="14" rx="2" fill="#A855F7"><title>12 contributions on May 27th.</title></rect>
 <rect x="479" y="236" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on May 28th.</title></rect>
 <rect x="479" y="255" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on May 29th.</title></rect>
 <rect x="479" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 30th.</title></rect>
 <rect x="498" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on May 31st.</title></rect>
 <text x="498" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Jun</text>
-<rect x="498" y="179" width="14" height="14" rx="2" fill="#2D5A8E"><title>8 contributions on June 1st.</title></rect>
+<rect x="498" y="179" width="14" height="14" rx="2" fill="#58A6FF"><title>8 contributions on June 1st.</title></rect>
 <rect x="498" y="198" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on June 2nd.</title></rect>
 <rect x="498" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on June 3rd.</title></rect>
 <rect x="498" y="236" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on June 4th.</title></rect>
 <rect x="498" y="255" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on June 5th.</title></rect>
 <rect x="498" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on June 6th.</title></rect>
-<rect x="517" y="160" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on June 7th.</title></rect>
+<rect x="517" y="160" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on June 7th.</title></rect>
 <rect x="517" y="179" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on June 8th.</title></rect>
 <rect x="517" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on June 9th.</title></rect>
 <rect x="517" y="217" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on June 10th.</title></rect>
@@ -191,26 +191,26 @@
 <rect x="536" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on June 14th.</title></rect>
 <rect x="536" y="179" width="14" height="14" rx="2" fill="#2D5A8E"><title>7 contributions on June 15th.</title></rect>
 <rect x="536" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>7 contributions on June 16th.</title></rect>
-<rect x="536" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>8 contributions on June 17th.</title></rect>
-<rect x="536" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>9 contributions on June 18th.</title></rect>
-<rect x="536" y="255" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on June 19th.</title></rect>
+<rect x="536" y="217" width="14" height="14" rx="2" fill="#58A6FF"><title>8 contributions on June 17th.</title></rect>
+<rect x="536" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>9 contributions on June 18th.</title></rect>
+<rect x="536" y="255" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on June 19th.</title></rect>
 <rect x="536" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on June 20th.</title></rect>
 <rect x="555" y="160" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on June 21st.</title></rect>
 <rect x="555" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on June 22nd.</title></rect>
 <rect x="555" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>7 contributions on June 23rd.</title></rect>
-<rect x="555" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on June 24th.</title></rect>
+<rect x="555" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on June 24th.</title></rect>
 <rect x="555" y="236" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on June 25th.</title></rect>
 <rect x="555" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on June 26th.</title></rect>
 <rect x="555" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on June 27th.</title></rect>
-<rect x="574" y="160" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on June 28th.</title></rect>
+<rect x="574" y="160" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on June 28th.</title></rect>
 <rect x="574" y="179" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on June 29th.</title></rect>
-<rect x="574" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>8 contributions on June 30th.</title></rect>
+<rect x="574" y="198" width="14" height="14" rx="2" fill="#58A6FF"><title>8 contributions on June 30th.</title></rect>
 <text x="574" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Jul</text>
-<rect x="574" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on July 1st.</title></rect>
+<rect x="574" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on July 1st.</title></rect>
 <rect x="574" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on July 2nd.</title></rect>
 <rect x="574" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on July 3rd.</title></rect>
 <rect x="574" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on July 4th.</title></rect>
-<rect x="593" y="160" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on July 5th.</title></rect>
+<rect x="593" y="160" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on July 5th.</title></rect>
 <rect x="593" y="179" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on July 6th.</title></rect>
 <rect x="593" y="198" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on July 7th.</title></rect>
 <rect x="593" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on July 8th.</title></rect>
@@ -219,8 +219,8 @@
 <rect x="593" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on July 11th.</title></rect>
 <rect x="612" y="160" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on July 12th.</title></rect>
 <rect x="612" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on July 13th.</title></rect>
-<rect x="612" y="198" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on July 14th.</title></rect>
-<rect x="612" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on July 15th.</title></rect>
+<rect x="612" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on July 14th.</title></rect>
+<rect x="612" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on July 15th.</title></rect>
 <rect x="612" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on July 16th.</title></rect>
 <rect x="612" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on July 17th.</title></rect>
 <rect x="612" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on July 18th.</title></rect>
@@ -257,12 +257,12 @@
 <rect x="707" y="179" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on August 17th.</title></rect>
 <rect x="707" y="198" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on August 18th.</title></rect>
 <rect x="707" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on August 19th.</title></rect>
-<rect x="707" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>8 contributions on August 20th.</title></rect>
-<rect x="707" y="255" width="14" height="14" rx="2" fill="#2D5A8E"><title>9 contributions on August 21st.</title></rect>
+<rect x="707" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>9 contributions on August 20th.</title></rect>
+<rect x="707" y="255" width="14" height="14" rx="2" fill="#58A6FF"><title>9 contributions on August 21st.</title></rect>
 <rect x="707" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on August 22nd.</title></rect>
 <rect x="726" y="160" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on August 23rd.</title></rect>
 <rect x="726" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on August 24th.</title></rect>
-<rect x="726" y="198" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on August 25th.</title></rect>
+<rect x="726" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on August 25th.</title></rect>
 <rect x="726" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on August 26th.</title></rect>
 <rect x="726" y="236" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on August 27th.</title></rect>
 <rect x="726" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on August 28th.</title></rect>
@@ -277,16 +277,16 @@
 <rect x="745" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 5th.</title></rect>
 <rect x="764" y="160" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on September 6th.</title></rect>
 <rect x="764" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 7th.</title></rect>
-<rect x="764" y="198" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on September 8th.</title></rect>
+<rect x="764" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on September 8th.</title></rect>
 <rect x="764" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 9th.</title></rect>
-<rect x="764" y="236" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on September 10th.</title></rect>
+<rect x="764" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on September 10th.</title></rect>
 <rect x="764" y="255" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on September 11th.</title></rect>
 <rect x="764" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 12th.</title></rect>
-<rect x="783" y="160" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on September 13th.</title></rect>
+<rect x="783" y="160" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on September 13th.</title></rect>
 <rect x="783" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 14th.</title></rect>
 <rect x="783" y="198" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on September 15th.</title></rect>
 <rect x="783" y="217" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on September 16th.</title></rect>
-<rect x="783" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>10 contributions on September 17th.</title></rect>
+<rect x="783" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>10 contributions on September 17th.</title></rect>
 <rect x="783" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 18th.</title></rect>
 <rect x="783" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 19th.</title></rect>
 <rect x="802" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 20th.</title></rect>
@@ -297,48 +297,48 @@
 <rect x="802" y="255" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on September 25th.</title></rect>
 <rect x="802" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 26th.</title></rect>
 <rect x="821" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 27th.</title></rect>
-<rect x="821" y="179" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on September 28th.</title></rect>
+<rect x="821" y="179" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on September 28th.</title></rect>
 <rect x="821" y="198" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on September 29th.</title></rect>
 <rect x="821" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on September 30th.</title></rect>
 <text x="821" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Oct</text>
-<rect x="821" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>13 contributions on October 1st.</title></rect>
+<rect x="821" y="236" width="14" height="14" rx="2" fill="#A855F7"><title>13 contributions on October 1st.</title></rect>
 <rect x="821" y="255" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 2nd.</title></rect>
-<rect x="821" y="274" width="14" height="14" rx="2" fill="#58A6FF"><title>11 contributions on October 3rd.</title></rect>
+<rect x="821" y="274" width="14" height="14" rx="2" fill="#58A6FF"><title>8 contributions on October 3rd.</title></rect>
 <rect x="840" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 4th.</title></rect>
 <rect x="840" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 5th.</title></rect>
-<rect x="840" y="198" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 6th.</title></rect>
-<rect x="840" y="217" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 7th.</title></rect>
-<rect x="840" y="236" width="14" height="14" rx="2" fill="#A855F7"><title>30 contributions on October 8th.</title></rect>
+<rect x="840" y="198" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 6th.</title></rect>
+<rect x="840" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 7th.</title></rect>
+<rect x="840" y="236" width="14" height="14" rx="2" fill="#A855F7"><title>15 contributions on October 8th.</title></rect>
 <rect x="840" y="255" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 9th.</title></rect>
 <rect x="840" y="274" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 10th.</title></rect>
-<rect x="859" y="160" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 11th.</title></rect>
-<rect x="859" y="179" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 12th.</title></rect>
-<rect x="859" y="198" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 13th.</title></rect>
-<rect x="859" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 14th.</title></rect>
-<rect x="859" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>10 contributions on October 15th.</title></rect>
+<rect x="859" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 11th.</title></rect>
+<rect x="859" y="179" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 12th.</title></rect>
+<rect x="859" y="198" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 13th.</title></rect>
+<rect x="859" y="217" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 14th.</title></rect>
+<rect x="859" y="236" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on October 15th.</title></rect>
 <rect x="859" y="255" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 16th.</title></rect>
 <rect x="859" y="274" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on October 17th.</title></rect>
-<rect x="878" y="160" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 18th.</title></rect>
-<rect x="878" y="179" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 19th.</title></rect>
+<rect x="878" y="160" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on October 18th.</title></rect>
+<rect x="878" y="179" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 19th.</title></rect>
 <rect x="878" y="198" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 20th.</title></rect>
-<rect x="878" y="217" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on October 21st.</title></rect>
-<rect x="878" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on October 22nd.</title></rect>
+<rect x="878" y="217" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 21st.</title></rect>
+<rect x="878" y="236" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on October 22nd.</title></rect>
 <rect x="878" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 23rd.</title></rect>
 <rect x="878" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 24th.</title></rect>
-<rect x="897" y="160" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 25th.</title></rect>
-<rect x="897" y="179" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on October 26th.</title></rect>
+<rect x="897" y="160" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 25th.</title></rect>
+<rect x="897" y="179" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 26th.</title></rect>
 <rect x="897" y="198" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 27th.</title></rect>
 <rect x="897" y="217" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 28th.</title></rect>
 <rect x="897" y="236" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 29th.</title></rect>
 <rect x="897" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on October 30th.</title></rect>
-<rect x="897" y="274" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on October 31st.</title></rect>
+<rect x="897" y="274" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on October 31st.</title></rect>
 <text x="916" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Nov</text>
 <rect x="916" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 1st.</title></rect>
 <rect x="916" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 2nd.</title></rect>
 <rect x="916" y="198" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 3rd.</title></rect>
 <rect x="916" y="217" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on November 4th.</title></rect>
 <rect x="916" y="236" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 5th.</title></rect>
-<rect x="916" y="255" width="14" height="14" rx="2" fill="#203553"><title>5 contributions on November 6th.</title></rect>
+<rect x="916" y="255" width="14" height="14" rx="2" fill="#2D5A8E"><title>5 contributions on November 6th.</title></rect>
 <rect x="916" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 7th.</title></rect>
 <rect x="935" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 8th.</title></rect>
 <rect x="935" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 9th.</title></rect>
@@ -361,42 +361,43 @@
 <rect x="973" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on November 26th.</title></rect>
 <rect x="973" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 27th.</title></rect>
 <rect x="973" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on November 28th.</title></rect>
-<rect x="992" y="160" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on November 29th.</title></rect>
-<rect x="992" y="179" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on November 30th.</title></rect>
+<rect x="992" y="160" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on November 29th.</title></rect>
+<rect x="992" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on November 30th.</title></rect>
 <text x="992" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Dec</text>
-<rect x="992" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>9 contributions on December 1st.</title></rect>
-<rect x="992" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 2nd.</title></rect>
-<rect x="992" y="236" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 3rd.</title></rect>
+<rect x="992" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>7 contributions on December 1st.</title></rect>
+<rect x="992" y="217" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 2nd.</title></rect>
+<rect x="992" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 3rd.</title></rect>
 <rect x="992" y="255" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 4th.</title></rect>
 <rect x="992" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 5th.</title></rect>
-<rect x="1011" y="160" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 6th.</title></rect>
-<rect x="1011" y="179" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 7th.</title></rect>
-<rect x="1011" y="198" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 8th.</title></rect>
-<rect x="1011" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 9th.</title></rect>
-<rect x="1011" y="236" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 10th.</title></rect>
+<rect x="1011" y="160" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 6th.</title></rect>
+<rect x="1011" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 7th.</title></rect>
+<rect x="1011" y="198" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 8th.</title></rect>
+<rect x="1011" y="217" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 9th.</title></rect>
+<rect x="1011" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 10th.</title></rect>
 <rect x="1011" y="255" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 11th.</title></rect>
 <rect x="1011" y="274" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 12th.</title></rect>
 <rect x="1030" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 13th.</title></rect>
-<rect x="1030" y="179" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on December 14th.</title></rect>
-<rect x="1030" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>7 contributions on December 15th.</title></rect>
-<rect x="1030" y="217" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 16th.</title></rect>
-<rect x="1030" y="236" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 17th.</title></rect>
+<rect x="1030" y="179" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 14th.</title></rect>
+<rect x="1030" y="198" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on December 15th.</title></rect>
+<rect x="1030" y="217" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 16th.</title></rect>
+<rect x="1030" y="236" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 17th.</title></rect>
 <rect x="1030" y="255" width="14" height="14" rx="2" fill="#203553"><title>3 contributions on December 18th.</title></rect>
 <rect x="1030" y="274" width="14" height="14" rx="2" fill="#2D5A8E"><title>6 contributions on December 19th.</title></rect>
 <rect x="1049" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 20th.</title></rect>
-<rect x="1049" y="179" width="14" height="14" rx="2" fill="#2D5A8E"><title>8 contributions on December 21st.</title></rect>
-<rect x="1049" y="198" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 22nd.</title></rect>
-<rect x="1049" y="217" width="14" height="14" rx="2" fill="#203553"><title>4 contributions on December 23rd.</title></rect>
-<rect x="1049" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>11 contributions on December 24th.</title></rect>
+<rect x="1049" y="179" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on December 21st.</title></rect>
+<rect x="1049" y="198" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 22nd.</title></rect>
+<rect x="1049" y="217" width="14" height="14" rx="2" fill="#203553"><title>2 contributions on December 23rd.</title></rect>
+<rect x="1049" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>9 contributions on December 24th.</title></rect>
 <rect x="1049" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 25th.</title></rect>
-<rect x="1049" y="274" width="14" height="14" rx="2" fill="#58A6FF"><title>12 contributions on December 26th.</title></rect>
-<rect x="1068" y="160" width="14" height="14" rx="2" fill="#203553"><title>1 contribution on December 27th.</title></rect>
-<rect x="1068" y="179" width="14" height="14" rx="2" fill="#A855F7"><title>21 contributions on December 28th.</title></rect>
-<rect x="1068" y="198" width="14" height="14" rx="2" fill="#58A6FF"><title>15 contributions on December 29th.</title></rect>
-<rect x="1068" y="217" width="14" height="14" rx="2" fill="#A855F7"><title>17 contributions on December 30th.</title></rect>
-<rect x="1068" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>11 contributions on December 31st.</title></rect>
+<rect x="1049" y="274" width="14" height="14" rx="2" fill="#58A6FF"><title>10 contributions on December 26th.</title></rect>
+<rect x="1068" y="160" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on December 27th.</title></rect>
+<rect x="1068" y="179" width="14" height="14" rx="2" fill="#A855F7"><title>19 contributions on December 28th.</title></rect>
+<rect x="1068" y="198" width="14" height="14" rx="2" fill="#A855F7"><title>13 contributions on December 29th.</title></rect>
+<rect x="1068" y="217" width="14" height="14" rx="2" fill="#A855F7"><title>15 contributions on December 30th.</title></rect>
+<rect x="1068" y="236" width="14" height="14" rx="2" fill="#58A6FF"><title>9 contributions on December 31st.</title></rect>
 <text x="1068" y="151" fill="#C9D1D9" font-family="Consolas, monospace" font-size="15">Jan</text>
-<rect x="1068" y="255" width="14" height="14" rx="2" fill="#161B22"><title>No contributions on January 1st.</title></rect>
+<rect x="1068" y="255" width="14" height="14" rx="2" fill="#A855F7"><title>12 contributions on January 1st.</title></rect>
+<rect x="1068" y="274" width="14" height="14" rx="2" fill="#2D5A8E"><title>4 contributions on January 2nd.</title></rect>
 <text x="28" y="188" fill="#C9D1D9" font-family="Consolas, monospace" font-size="14">M</text>
 <text x="28" y="226" fill="#C9D1D9" font-family="Consolas, monospace" font-size="14">W</text>
 <text x="28" y="264" fill="#C9D1D9" font-family="Consolas, monospace" font-size="14">F</text>
